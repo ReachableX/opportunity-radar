@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="查看跨平台的有奖活动、创作者激励和兼职接单渠道。">
+  <title>机会雷达 · 跨平台有偿机会目录</title>
+  <style>/* BUILD:CSS */</style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>机会雷达</a>
+      <a class="mast-link" href="#catalog">浏览目录</a>
+    </div>
+  </header>
+  <main class="shell" id="top">
+    <section class="overview" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">跨平台有偿机会</h1>
+        <p class="intro">查看有奖活动、创作者激励和兼职接单渠道。每条附参与条件、获酬方式和来源。</p>
+        <p class="snapshot">最近核对 <time id="snapshot-date"></time> <span aria-hidden="true">·</span> 北京时间</p>
+      </div>
+      <dl class="stats">
+        <div><dt>平台</dt><dd id="platform-count">–</dd></div>
+        <div><dt>未过期活动</dt><dd id="event-count">–</dd></div>
+        <div><dt>创作者激励</dt><dd id="program-count">–</dd></div>
+        <div><dt>接单与兼职渠道</dt><dd id="market-count">–</dd></div>
+      </dl>
+    </section>
+
+    <section id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <h2 id="catalog-title">机会目录</h2>
+        <details class="platform-stats">
+          <summary>分平台统计</summary>
+          <div class="platform-drop">
+            <table>
+              <caption>按平台统计当前收录条目</caption>
+              <thead><tr><th scope="col">平台</th><th scope="col">活动</th><th scope="col">激励</th><th scope="col">渠道</th></tr></thead>
+              <tbody id="platform-rows"></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+      <div class="controls">
+        <div class="categories" role="group" aria-label="机会类型">
+          <button type="button" data-kind="all" aria-pressed="true">全部</button>
+          <button type="button" data-kind="event" aria-pressed="false">活动与征集</button>
+          <button type="button" data-kind="program" aria-pressed="false">创作者激励</button>
+          <button type="button" data-kind="market" aria-pressed="false">接单与兼职</button>
+        </div>
+        <form class="filters" id="filters" role="search">
+          <label class="search">搜索<input id="query" type="search" placeholder="搜平台、技能或活动名" autocomplete="off"></label>
+          <label>平台<select id="platform"><option value="">全部平台</option></select></label>
+          <label>技能<select id="skill"><option value="">全部技能</option></select></label>
+          <label>获酬方式<select id="mode"><option value="">全部方式</option></select></label>
+          <label>状态<select id="availability">
+            <option value="current">当前可关注</option>
+            <option value="all">含已截止</option>
+            <option value="soon">7 天内截止</option>
+          </select></label>
+        </form>
+      </div>
+      <div class="results-heading">
+        <p id="result-count" aria-live="polite"></p>
+        <button class="text-button" id="clear" type="button">重置筛选</button>
+      </div>
+      <div id="results" class="cards"></div>
+      <noscript>打开 JavaScript 后可以搜索和筛选目录。</noscript>
+    </section>
+    <footer>任务是否开放、奖励和结算条件以来源页面为准。长期渠道的具体岗位、商单和任务需在对应平台查看。</footer>
+  </main>
+  <script id="dataset" type="application/json">/* BUILD:DATA */</script>
+  <script>/* BUILD:JS */</script>
+</body>
+</html>
