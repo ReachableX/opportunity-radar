@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-02",
+  "checkedOn": "2026-12-03",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -17,8 +17,10 @@
       "action": "在报名期完成报名，按赛程交付解决真实问题的 AI 作品。",
       "url": "https://hackathon-s3.event.zhihu.com/",
       "secondary": "https://www.modelscope.cn/events/421/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
-      "note": "报名和作品提交是两段赛程，日期按主办方指南。",
-      "evidence": "official"
+      "note": "报名截止后，作品提交窗口为 12 月 5 日 10:00 至 12 月 7 日 10:00，决赛路演在 12 月 19 日。",
+      "evidence": "official",
+      "startLabel": "报名开始",
+      "startsAt": "2026-11-05"
     },
     {
       "id": "bili-genshin-72",
@@ -36,7 +38,9 @@
       "action": "选择符合要求的话题投稿，或按活动要求在原神分区直播。",
       "url": "https://www.bilibili.com/opus/1266699244923781120",
       "note": "现金面向相应内容赛道。参与任务所获原石和游戏道具单独计算。",
-      "evidence": "official"
+      "evidence": "official",
+      "startLabel": "话题投稿开始",
+      "startsAt": "2026-11-04T11:00:00+08:00"
     },
     {
       "id": "weibo-video-2026",
@@ -53,9 +57,11 @@
       "eligibility": "面向真人创作者，参赛视频须原创、至少 1 分钟，清晰度至少 1080p。",
       "action": "发布视频并添加活动主话题及对应赛道话题。",
       "url": "https://weibo.com/2/detail/5356366529036936",
-      "secondary": "https://weibo.com/2/detail/5355897647793037",
-      "note": "依据站内公开活动说明整理。奖金按赛道和名次评选，具体以微博活动入口为准。",
-      "evidence": "public"
+      "secondary": "https://www.sina.cn/news/detail/5352070892225812.html",
+      "note": "央视频公告写征集至 12 月 31 日，站内参与说明写投稿至 12 月 18 日、此后评审投票。此处按较早的投稿截止提醒，参与前请复核当期赛道。",
+      "evidence": "public",
+      "startLabel": "征集启动",
+      "startsAt": "2026-10-09"
     },
     {
       "id": "codegeist-2026",
@@ -73,8 +79,10 @@
       "action": "用 Atlassian Forge 做应用，提交可安装测试的链接、说明和 5 分钟以内演示视频。",
       "url": "https://codegeist2026.devpost.com/",
       "secondary": "https://codegeist2026.devpost.com/details/dates",
-      "note": "截止时间由主办方的 12 月 22 日 12:00 PST 转为北京时间。",
-      "evidence": "official"
+      "note": "开始按平台提交日程（PDT 09:15）换算；正式规则写 09:00，相差 15 分钟。截止按 PST 12:00 换算。",
+      "evidence": "official",
+      "startLabel": "提交开放",
+      "startsAt": "2026-10-28T00:15:00+08:00"
     },
     {
       "id": "openlet-winter",
@@ -93,7 +101,9 @@
       "url": "https://tianchi.aliyun.com/competition/entrance/532515/introduction",
       "secondary": "https://tiangongkaiwuai.cn/contests/tianchi-openlet-embodied",
       "note": "奖金和季节赛日期由赛事目录交叉补充。具体报名时点和冬季赛奖励分配以官方报名页为准。",
-      "evidence": "crosschecked"
+      "evidence": "crosschecked",
+      "startLabel": "冬季赛开始",
+      "startsAt": "2026-09-29"
     },
     {
       "id": "thepaper-nonfiction-4",
@@ -111,7 +121,9 @@
       "action": "准备创作手记和 2–10 万字正文，按启事要求发送投稿材料。",
       "url": "https://www.thepaper.cn/newsDetail_forward_34024000",
       "note": "稿件格式、字数和首发条款以征稿启事为准。",
-      "evidence": "official"
+      "evidence": "official",
+      "startLabel": "征稿开始",
+      "startsAt": "2026-09-17"
     },
     {
       "id": "bili-ai-s2",
@@ -128,8 +140,10 @@
       "eligibility": "参赛作品须原创，产品可运行和交互，且为新建或参赛期内有更新。",
       "action": "用 AI 工具做产品，发布至少 1 分钟的横屏演示，加赛事标签。",
       "url": "https://www.bilibili.com/opus/1262431200618741810",
-      "note": "官方规则写明持续征集并另行公布截稿日期。获奖作品涉及独家展示规则。",
-      "evidence": "official"
+      "note": "规则规定将至少提前 30 个自然日公告截稿时间。话题页另列 2027 年 10 月 24 日 00:00，尚未核实为正式截稿日。",
+      "evidence": "official",
+      "startLabel": "投稿开始",
+      "startsAt": "2026-10-24T00:00:00+08:00"
     },
     {
       "id": "bili-incentive",
@@ -369,6 +383,27 @@
       "url": "https://www.upwork.com/work",
       "note": "订单费率和投标条件以平台当前页面为准。",
       "evidence": "official"
+    },
+    {
+      "id": "xhs-genshin-72",
+      "title": "小红书《原神》7.2 版本创作赛道",
+      "platform": "小红书",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "reward": "创作赛道可获奖金，金额按站内赛道规则；任务积分可抽取游戏道具。",
+      "startsAt": "2026-11-04",
+      "startLabel": "活动开始",
+      "deadline": "2026-12-15",
+      "deadlineLabel": "活动结束",
+      "format": "线上投稿",
+      "eligibility": "按游戏官方说明绑定角色，冒险等阶至少 10 级。",
+      "action": "在小红书搜索「原神」，进入当期活动页选话题并投稿。",
+      "url": "https://ys.mihoyo.com/main/news/detail/167213",
+      "note": "不同平台有独立的活动入口和奖励规则。",
+      "evidence": "official"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-03T08:35:54+08:00"
 }

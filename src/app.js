@@ -9,6 +9,7 @@ const modes = {
 const rewards = { cash: "现金", mixed: "现金及其他", variable: "金额随规则变化" };
 const labels = {
   soon: "即将截止",
+  upcoming: "尚未开始",
   open: "进行中",
   undated: "截期待公告",
   closed: "已截止",
@@ -21,8 +22,9 @@ const dayMs = 24 * 60 * 60 * 1000;
 
 function statusOf(entry, now) {
   if (entry.kind !== "event") return entry.kind;
-  if (!entry.deadline) return "undated";
   const today = chinaDate.format(now);
+  if (entry.startsAt && (entry.startsAt.length === 10 ? entry.startsAt > today : new Date(entry.startsAt) > now)) return "upcoming";
+  if (!entry.deadline) return "undated";
   const dateOnly = entry.deadline.length === 10;
   if (dateOnly ? entry.deadline < today : new Date(entry.deadline) <= now) return "closed";
   const daysLeft = (Date.parse(entry.deadline.slice(0, 10)) - Date.parse(today)) / dayMs;
@@ -45,7 +47,7 @@ function selectEntries(entries, filters, now) {
     ].join(" ").toLocaleLowerCase();
     return terms.every((term) => searchable.includes(term));
   });
-  const order = ["soon", "open", "undated", "program", "market", "closed"];
+  const order = ["soon", "open", "upcoming", "undated", "program", "market", "closed"];
   return ranked.sort((left, right) => {
     const difference = order.indexOf(statusOf(left, now)) - order.indexOf(statusOf(right, now));
     return difference || (left.deadline ?? "").localeCompare(right.deadline ?? "");
@@ -75,6 +77,7 @@ function node(tag, content, className) {
 
 function sourceLink(url, label) {
   const link = node("a", label);
+  if (!/^https:\/\//i.test(url)) return node("span", "来源链接无效");
   link.href = url;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
@@ -82,11 +85,9 @@ function sourceLink(url, label) {
 }
 
 function deadlineText(entry) {
-  if (entry.deadline) {
-    const value = entry.deadline.slice(0, 16).replace("T", " ");
-    return `${entry.deadlineLabel} ${value}`;
-  }
-  return entry.kind === "event" ? "截止日期待公告" : entry.format;
+  if (entry.kind !== "event") return entry.format;
+  const show = (value) => value ? value.slice(0, 16).replace("T", " ") : "待确认";
+  return `${entry.startLabel || "开始"} ${show(entry.startsAt)} · ${entry.deadlineLabel || "截止"} ${entry.deadline ? show(entry.deadline) : "待公告"}`;
 }
 
 function cardFor(entry, now) {
@@ -118,25 +119,32 @@ function cardFor(entry, now) {
 
 function mount() {
   const get = (id) => document.getElementById(id);
-  const data = JSON.parse(get("dataset").textContent);
+  let data = JSON.parse(get("dataset").textContent);
   const filterIds = ["query", "platform", "skill", "mode", "availability"];
   const buttons = [...document.querySelectorAll("[data-kind]")];
   let kind = "all";
   const sorted = (values) => [...new Set(values)].sort((a, b) => a.localeCompare(b, "zh-CN"));
-  const options = {
-    platform: sorted(data.entries.map((entry) => entry.platform)).map((value) => [value, value]),
-    skill: sorted(data.entries.map((entry) => entry.skill)).map((value) => [value, value]),
-    mode: Object.entries(modes),
-  };
-  for (const [id, pairs] of Object.entries(options)) {
-    for (const [value, label] of pairs) {
-      const option = node("option", label);
-      option.value = value;
-      get(id).append(option);
+  function updateFilters() {
+    const options = {
+      platform: sorted(data.entries.map((entry) => entry.platform)).map((value) => [value, value]),
+      skill: sorted(data.entries.map((entry) => entry.skill)).map((value) => [value, value]),
+      mode: Object.entries(modes),
+    };
+    for (const [id, pairs] of Object.entries(options)) {
+      const select = get(id);
+      const previous = select.value;
+      select.replaceChildren(select.options[0]);
+      for (const [value, label] of pairs) {
+        const option = node("option", label);
+        option.value = value;
+        select.append(option);
+      }
+      if (pairs.some(([value]) => value === previous)) select.value = previous;
     }
+    const stamp = data.updatedAt || data.checkedOn;
+    get("snapshot-date").textContent = stamp.slice(0, 16).replace("T", " ");
+    get("snapshot-date").dateTime = stamp;
   }
-  get("snapshot-date").textContent = data.checkedOn;
-  get("snapshot-date").dateTime = data.checkedOn;
 
   function render() {
     const filters = { kind };
@@ -176,7 +184,41 @@ function mount() {
     kind = "all";
     render();
   });
+  updateFilters();
   render();
+  if (!/^https?:$/.test(location.protocol)) return;
+  const feed = "https://raw.githubusercontent.com/ReachableX/opportunity-radar/main/data/opportunities.json";
+  let syncing = false;
+  const clockState = () => data.entries.map(entry => statusOf(entry, new Date())).join("|");
+  let lastClockState = clockState();
+  async function sync() {
+    if (syncing || document.hidden) return;
+    const currentClockState = clockState();
+    if (currentClockState !== lastClockState) {
+      render();
+      lastClockState = currentClockState;
+    }
+    syncing = true;
+    try {
+      const response = await fetch(feed, { cache: "no-cache", signal: AbortSignal.timeout(15000) });
+      if (!response.ok) throw new Error("Feed request failed");
+      const latest = await response.json();
+      if (!Array.isArray(latest.entries) || !latest.entries.length || !latest.checkedOn) throw new Error("Invalid catalog");
+      if (JSON.stringify(latest) !== JSON.stringify(data)) {
+        data = latest;
+        updateFilters();
+        render();
+      }
+      get("sync-state").textContent = "· 已连接在线目录";
+    } catch {
+      get("sync-state").textContent = "· 同步暂不可用，显示上次载入的数据";
+    } finally {
+      syncing = false;
+    }
+  }
+  sync();
+  window.setInterval(sync, 60000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) { render(); sync(); } });
 }
 
 if (typeof document !== "undefined") mount();

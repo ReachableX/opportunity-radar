@@ -43,7 +43,18 @@ def validate(data):
             parsed = urlparse(url)
             if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
                 raise ValueError(f"Expected a public HTTPS link in {entry_id}: {url}")
+        start = entry.get("startsAt")
         deadline = entry["deadline"]
+        if start:
+            if entry["kind"] != "event" or not entry.get("startLabel"):
+                raise ValueError(f"Missing event start label: {entry_id}")
+            if len(start) == 10:
+                date.fromisoformat(start)
+            elif datetime.fromisoformat(start).utcoffset() != timedelta(hours=8):
+                raise ValueError(f"Timed starts must use Beijing time: {entry_id}")
+            if deadline and (start[:10] > deadline[:10] or
+                    (len(start) > 10 and len(deadline) > 10 and datetime.fromisoformat(start) > datetime.fromisoformat(deadline))):
+                raise ValueError(f"Start after deadline: {entry_id}")
         if deadline is None:
             continue
         if entry["kind"] != "event" or not entry["deadlineLabel"]:
