@@ -1,0 +1,12 @@
+{
+  "name": "lei",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "build": {
+    "command": "python build.py --cloudflare",
+    "watch_dir": ["src", "data"]
+  },
+  "assets": {
+    "directory": "./dist"
+  }
+}

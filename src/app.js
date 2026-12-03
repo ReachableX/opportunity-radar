@@ -187,7 +187,7 @@ function mount() {
   updateFilters();
   render();
   if (!/^https?:$/.test(location.protocol)) return;
-  const feed = "https://raw.githubusercontent.com/ReachableX/opportunity-radar/main/data/opportunities.json";
+  const feed = document.documentElement.dataset.feed;
   let syncing = false;
   const clockState = () => data.entries.map(entry => statusOf(entry, new Date())).join("|");
   let lastClockState = clockState();

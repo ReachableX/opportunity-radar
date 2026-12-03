@@ -11,6 +11,8 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "src"
 OUTPUT = ROOT / "docs" / "index.html"
+CATALOG_PATH = ROOT / "data" / "opportunities.json"
+GITHUB_FEED = "https://raw.githubusercontent.com/ReachableX/opportunity-radar/main/data/opportunities.json"
 KINDS = {"event", "program", "market"}
 MODES = {"contest", "performance", "contract", "employment"}
 REWARDS = {"cash", "mixed", "variable"}
@@ -65,23 +67,33 @@ def validate(data):
             raise ValueError(f"Timed deadlines must use Beijing time: {entry_id}")
 
 
-def build():
-    data = json.loads((ROOT / "data" / "opportunities.json").read_text(encoding="utf-8"))
+def build(data, feed_url):
     validate(data)
     values = {
+        "FEED": feed_url,
         "CSS": (SOURCE / "style.css").read_text(encoding="utf-8"),
         "JS": (SOURCE / "app.js").read_text(encoding="utf-8"),
         "DATA": json.dumps(data, ensure_ascii=False).replace("<", r"\u003c"),
     }
     template = (SOURCE / "index.html").read_text(encoding="utf-8")
-    return re.sub(r"/\* BUILD:(CSS|DATA|JS) \*/", lambda match: values[match[1]], template)
+    return re.sub(r"/\* BUILD:(CSS|DATA|JS|FEED) \*/", lambda match: values[match[1]], template)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="Check that the tracked build is current.")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="Check that the tracked build is current.")
+    mode.add_argument("--cloudflare", action="store_true", help="Build a self-contained Workers asset directory.")
     args = parser.parse_args()
-    rendered = build()
+    catalog = CATALOG_PATH.read_bytes()
+    rendered = build(json.loads(catalog), "/data/opportunities.json" if args.cloudflare else GITHUB_FEED)
+    if args.cloudflare:
+        destination = ROOT / "dist"
+        (destination / "data").mkdir(parents=True, exist_ok=True)
+        (destination / "index.html").write_text(rendered, encoding="utf-8", newline="\n")
+        (destination / "data" / "opportunities.json").write_bytes(catalog)
+        print("Built Cloudflare assets in dist/.")
+        return
     if args.check:
         if not OUTPUT.exists() or OUTPUT.read_text(encoding="utf-8") != rendered:
             parser.exit(1, "docs/index.html is stale. Run python build.py.\n")

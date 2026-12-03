@@ -33,6 +33,10 @@ python build.py --check
 | `build.py` | 数据校验和单页构建 |
 | `docs/index.html` | 生成的独立网页，可从 GitHub Pages 的 `/docs` 目录发布 |
 
-## 部署到 Cloudflare Pages
+## 部署到 Cloudflare Workers
 
-在 Workers & Pages 中创建 Pages 项目，连接本仓库，生产分支选 `main`，框架预设选 None，构建命令留空，输出目录填 `docs`。发布成功后打开 Cloudflare 分配的 `pages.dev` 网址。采集任务独立于静态托管，读者无需安装软件。
+在 Cloudflare 的 Workers & Pages 中选择 Create application，连接 GitHub 并导入现有仓库 `ReachableX/opportunity-radar`。Worker 名填 `lei`，生产分支选 `main`，根目录采用默认值，构建命令留空，部署命令填 `npx wrangler deploy`。Wrangler 会按仓库配置调用 Python 构建页面和同域名的 `/data/opportunities.json`。首次部署成功后，使用控制台显示的 workers.dev 网址访问。
+
+以后可以在 GitHub 网页上编辑 `data/opportunities.json` 或 `src/` 并提交。Workers Builds 根据每次提交重新生成并发布，公开搜索和筛选在浏览器内运行。Cloudflare 的部署日志、域名和密钥在控制台管理，直接在控制台修改的 Worker 代码需另行提交到 GitHub，才能随下一次构建保留。
+
+本地用 `python build.py --cloudflare` 生成 `dist/`，再用 `python -m http.server --directory dist` 验证首页和数据。现有采集任务继续更新 GitHub。新增私有收藏、订阅等功能时，可在此 Worker 增加 API、绑定 D1，把数据表迁移文件纳入 Git；用户记录保存在数据库内。若主要读者在亚洲，创建 D1 时可选亚太位置提示 `apac`。
