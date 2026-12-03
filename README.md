@@ -35,7 +35,9 @@ python build.py --check
 
 ## 部署到 Cloudflare Workers
 
-在 Cloudflare 的 Workers & Pages 中选择 Create application，连接 GitHub 并导入现有仓库 `ReachableX/opportunity-radar`。Worker 名填 `lei`，生产分支选 `main`，根目录采用默认值，构建命令留空，部署命令填 `npx wrangler deploy`。Wrangler 会按仓库配置调用 Python 构建页面和同域名的 `/data/opportunities.json`。首次部署成功后，使用控制台显示的 workers.dev 网址访问。
+线上网址为 [opradar.opradar.workers.dev](https://opradar.opradar.workers.dev/)。
+
+在 Cloudflare 的 Workers & Pages 中选择 Create application，连接 GitHub 并导入现有仓库 `ReachableX/opportunity-radar`。Worker 名填 `opradar`，生产分支选 `main`，根目录采用默认值，构建命令留空，部署命令填 `npx wrangler deploy`。Wrangler 会按仓库配置调用 Python 构建页面和同域名的 `/data/opportunities.json`。首次部署成功后，使用控制台显示的 workers.dev 网址访问。
 
 以后可以在 GitHub 网页上编辑 `data/opportunities.json` 或 `src/` 并提交。Workers Builds 根据每次提交重新生成并发布，公开搜索和筛选在浏览器内运行。Cloudflare 的部署日志、域名和密钥在控制台管理，直接在控制台修改的 Worker 代码需另行提交到 GitHub，才能随下一次构建保留。
 
