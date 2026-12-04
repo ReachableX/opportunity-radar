@@ -710,7 +710,48 @@
       "url": "https://weibo.com/2/detail/5371023068498012",
       "note": "主办方公告正文确认有现金奖励。本次未核实具体金额和分档条件。",
       "evidence": "official"
+    },
+    {
+      "id": "weibo-campus-yearend-topics-2026",
+      "title": "校园共创计划 · 年终热点创作激励",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "reward": "现金激励及流量曝光",
+      "startsAt": "2026-12-01",
+      "startLabel": "创作活动开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "创作活动截止",
+      "format": "线上",
+      "eligibility": "面向校园金橙 V 博主。",
+      "action": "通过 @微博校园 公告中的报名入口报名，围绕热点事件、跨领域话题或校园年度大事创作。",
+      "url": "https://weibo.com/2/detail/5371285053637340",
+      "note": "报名入口及规则配图见原帖。正文未列出奖金数额，报名表及配图本次未能读取。",
+      "evidence": "official"
+    },
+    {
+      "id": "weibo-super-topic-collections-2026",
+      "title": "次元收藏家 · 超话原创作品集征集",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "rewardType": "cash",
+      "reward": "万元现金激励，个人可获金额未核实",
+      "startsAt": "2026-11-11",
+      "startLabel": "作品集征集开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "作品集征集截止",
+      "format": "线上",
+      "eligibility": "需开通超话作品集创作权限，可通过官方问卷申请。",
+      "action": "使用超话作品集功能发布原创作品集，在作品介绍中添加 #次元收藏家# 话题。",
+      "url": "https://weibo.com/2/detail/5364097394672555",
+      "secondary": "https://event.me.weibo.com/wj/index?uniq_id=cefef019cff9e0d3e1fcca9d83def187",
+      "note": "开始日期按 @微博动漫 发布「即日起」公告的日期记录。获奖分档见原帖配图，本次未能读取。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-04T18:06:09+08:00"
+  "updatedAt": "2026-12-04T23:58:45+08:00"
 }
