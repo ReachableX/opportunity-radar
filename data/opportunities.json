@@ -669,7 +669,48 @@
       "url": "https://www.taptap.cn/moment/876582271673435144?group_id=901005",
       "note": "获奖名单于活动结束后 20 个工作日内在原帖公布。TapTap 收齐获奖者信息后 30 个工作日内发放现金。",
       "evidence": "official"
+    },
+    {
+      "id": "devpost-aws-msp-ai-2026",
+      "title": "AWS MSP AI 黑客松",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "cash",
+      "reward": "两个主赛道各设一等奖 10,000 美元、二等奖 7,000 美元、三等奖 5,000 美元。",
+      "startsAt": "2026-11-02T23:00:00+08:00",
+      "startLabel": "报名与提交开始",
+      "deadline": "2026-12-12T04:00:00+08:00",
+      "deadlineLabel": "报名与提交截止",
+      "format": "线上",
+      "eligibility": "个人须达到当地成年年龄，且受雇于或获授权代表已注册并签署 APN 条款的 AWS 合作伙伴。组队成员须来自同一合作伙伴。地区等限制见规则第 3 节。",
+      "action": "选择服务商运营或客户服务赛道，提交运行时实际调用 AWS AI 服务的应用。提供在线项目、共享给评委的私有代码仓库、架构图、概要设计文档和约 3 分钟的公开演示视频。",
+      "url": "https://aws-agentic-msp.devpost.com/",
+      "secondary": "https://aws-agentic-msp.devpost.com/rules",
+      "note": "每个项目最多获得一个奖项。既有项目须说明参赛期间完成的实质性更新。",
+      "evidence": "official"
+    },
+    {
+      "id": "weibo-podcast-remix-2026-12",
+      "title": "视频播客开麦计划 · 12 月二创开剪季",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "视频",
+      "mode": "performance",
+      "rewardType": "mixed",
+      "reward": "现金奖励及平台流量扶持",
+      "startsAt": "2026-12-01",
+      "startLabel": "活动开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "活动截止",
+      "format": "线上",
+      "eligibility": "面向微博金橙 V 创作者。新创作者可通过原帖问卷联系运营，参与资格以对接结果为准。",
+      "action": "在微博视频创作中心的活动入口发布播客切片、混剪或解说。视频须超过 1 分钟，清晰度至少 720p，并带 #视频播客开麦计划# 和 #视频播客上新计划#。",
+      "url": "https://weibo.com/2/detail/5371023068498012",
+      "note": "主办方公告正文确认有现金奖励。本次未核实具体金额和分档条件。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-04T11:59:26+08:00"
+  "updatedAt": "2026-12-04T18:06:09+08:00"
 }
