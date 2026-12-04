@@ -649,7 +649,27 @@
       "url": "https://sina.cn/news/detail/5364191143919869.html",
       "note": "11 月 12 日起「情感加热站」激励下线，此前已产生的奖励按原规则发放。",
       "evidence": "official"
+    },
+    {
+      "id": "taptap-zzz-34-checkin",
+      "title": "《绝区零》3.4 版本打卡分享抽奖",
+      "platform": "TapTap",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "reward": "抽取 10 名投稿者，每人获税前 98 元创作基金及 1 件官方周边",
+      "startsAt": "2026-12-02",
+      "startLabel": "打卡投稿开始",
+      "deadline": "2027-01-12",
+      "deadlineLabel": "打卡投稿截止",
+      "format": "线上",
+      "eligibility": "须在活动期间发布新作并保持动态公开。领奖时，创作者中心绑定的支付宝账户须与 TapTap 实名信息一致。",
+      "action": "带 #绝区零长日终尽# 分享新角色或版本体验。标题与正文合计超过 20 字，至少附 1 张图；视频须自制且超过 30 秒。",
+      "url": "https://www.taptap.cn/moment/876582271673435144?group_id=901005",
+      "note": "获奖名单于活动结束后 20 个工作日内在原帖公布。TapTap 收齐获奖者信息后 30 个工作日内发放现金。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-04T06:00:54+08:00"
+  "updatedAt": "2026-12-04T11:59:26+08:00"
 }
