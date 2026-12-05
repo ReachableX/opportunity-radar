@@ -896,7 +896,49 @@
       "secondary": "https://silicon-valley-buildathon.devpost.com/rules",
       "note": "提交窗口按主办方赛程页的美国东部标准时间换算。评审在提交截止后进行。",
       "evidence": "official"
+    },
+    {
+      "id": "devpost-genhacks-2026",
+      "title": "GenHacks 2026 · 学生软硬件开发赛",
+      "startsAt": "2026-11-02T06:00:00+08:00",
+      "deadline": "2026-12-27T06:00:00+08:00",
+      "reward": "现金奖池合计 1,050 加元，其中一等奖 500 加元；另有赞助商权益。",
+      "eligibility": "年满 13 岁的在校学生可个人或组队参赛，队伍人数不限，适用 Devpost 地区限制。",
+      "action": "在比赛开始后开发项目，选择赛道，提交代码、项目说明及不超过 3 分钟的演示视频；硬件项目附设备照片或视频。",
+      "url": "https://genhacks-open.devpost.com/",
+      "secondary": "https://genhacks-open.devpost.com/rules",
+      "note": "开放时间按正式规则换算。赛程表另列北京时间 11 月 1 日 12:00，两处提交截止时间一致。",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "startLabel": "项目提交开放",
+      "deadlineLabel": "项目提交截止",
+      "format": "线上",
+      "evidence": "official"
+    },
+    {
+      "id": "devpost-slay-hacks-2026",
+      "title": "SLAY HACKS 2026 · AI 项目开发赛",
+      "startsAt": "2026-11-07T13:00:00+08:00",
+      "deadline": null,
+      "reward": "分项现金奖共 4,500 美元，其中一等奖 2,000 美元；另有赞助权益。",
+      "eligibility": "活动页限定达到居住地成年年龄的学生，可个人或组队，适用 Devpost 地区限制。",
+      "action": "在 Devpost 提交 AI 项目说明、模型或工具使用说明、可访问的演示或视频、截图、代码仓库及运行说明。",
+      "url": "https://slayy-hacks.devpost.com/",
+      "secondary": "https://slayy-hacks.devpost.com/rules",
+      "note": "截止时间有冲突：规则正文写 12 月 7 日，未给出具体时刻；首页和赛程表列北京时间 12 月 26 日 06:00。未找到澄清公告。规则写总奖池 5,000 美元，现金仅按奖项明细合计。",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "startLabel": "项目提交开放",
+      "deadlineLabel": "项目提交截止",
+      "format": "线上",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-05T12:03:58+08:00"
+  "updatedAt": "2026-12-05T18:00:03+08:00"
 }
