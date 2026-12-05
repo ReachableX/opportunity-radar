@@ -855,7 +855,48 @@
       "url": "https://machineage.devpost.com/",
       "note": "允许基于既有项目参赛，须在赛期内完成实质性新开发。截止按赛程所列美国东部夏令时换算。",
       "secondary": "https://machineage.devpost.com/rules"
+    },
+    {
+      "id": "bili-cooking-lab-2",
+      "title": "料理研究所 2.0 · 原创美食制作投稿",
+      "platform": "哔哩哔哩",
+      "kind": "event",
+      "skill": "视频创作",
+      "mode": "performance",
+      "rewardType": "mixed",
+      "reward": "3、5、7 条有效稿件分别参与瓜分 2,000、3,000、4,000 元贝壳金，优质稿件另有流量扶持",
+      "startsAt": "2026-10-01",
+      "startLabel": "投稿开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "投稿截止",
+      "format": "线上",
+      "eligibility": "原创美食制作视频，每条至少 3 分钟、播放量至少 2,000；含商业推广的稿件不能参评。",
+      "action": "发布视频时带活动页列出的话题，如 #料理研究所#。",
+      "url": "https://www.bilibili.com/opus/1253743937739292688",
+      "note": "金额为各档共享奖池。另设的国庆加更奖已结束。活动数据统计至 12 月 31 日 23:59:59。",
+      "evidence": "official"
+    },
+    {
+      "id": "devpost-silicon-valley-buildathon-2026",
+      "title": "Silicon Valley Buildathon · 原型开发竞赛",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "cash",
+      "reward": "一等奖 1 名，500 美元现金",
+      "startsAt": "2026-11-09T09:00:00+08:00",
+      "startLabel": "项目提交开放",
+      "deadline": "2026-12-16T12:45:00+08:00",
+      "deadlineLabel": "项目提交截止",
+      "format": "线上",
+      "eligibility": "面向达到居住地法定成年年龄的学生，适用赛事地区限制，企业及专业组织不可参赛。",
+      "action": "在赛期内制作原创原型，在 Devpost 提交项目目标、核心功能演示及测试说明，标注复用材料与团队分工。",
+      "url": "https://silicon-valley-buildathon.devpost.com/",
+      "secondary": "https://silicon-valley-buildathon.devpost.com/rules",
+      "note": "提交窗口按主办方赛程页的美国东部标准时间换算。评审在提交截止后进行。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-05T06:02:38+08:00"
+  "updatedAt": "2026-12-05T12:03:58+08:00"
 }
