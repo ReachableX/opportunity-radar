@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-05",
+  "checkedOn": "2026-12-06",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -938,7 +938,69 @@
       "deadlineLabel": "项目提交截止",
       "format": "线上",
       "evidence": "official"
+    },
+    {
+      "kind": "event",
+      "format": "线上",
+      "evidence": "official",
+      "id": "bili-treasure-vlogger-11",
+      "title": "寻找 100 个宝藏 Vlogger 11.0 · 在 B 站与全世界干杯",
+      "platform": "哔哩哔哩",
+      "skill": "视频创作",
+      "mode": "performance",
+      "rewardType": "mixed",
+      "reward": "有效投稿共同瓜分 10,000 元奖金，以贝壳发放；另有关注抽奖。",
+      "startsAt": "2026-10-01T00:00:00+08:00",
+      "startLabel": "投稿开始",
+      "deadline": "2026-12-10T23:59:00+08:00",
+      "deadlineLabel": "规则正文投稿截止",
+      "eligibility": "首次公开的原创文化或生活 Vlog，至少 1 秒，不含商业推广。",
+      "action": "围绕跨文化交流、海外生活等活动方向投稿，添加 #寻找100个宝藏vlogger# 等指定话题之一。",
+      "url": "https://www.bilibili.com/opus/1253368510381293571",
+      "note": "奖金按有效投稿数量及质量综合评定。话题页曾标示 12 月 10 日 00:00，规则正文为当日 23:59；稳妥起见可在 12 月 9 日内投稿。",
+      "secondary": "https://www.bilibili.com/v/topic/detail?topic_id=1279324"
+    },
+    {
+      "kind": "event",
+      "format": "线上",
+      "evidence": "official",
+      "id": "devpost-arbiter-hacks-v1",
+      "title": "Arbiter Hacks V1 · 学生原型开发赛",
+      "platform": "Devpost",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "reward": "通用、减废两个赛道各设一等奖 100 美元现金、二等奖 50 美元现金，共 300 美元；另有赞助商服务额度。",
+      "startsAt": "2026-10-21T00:00:00+08:00",
+      "startLabel": "项目提交开放",
+      "deadline": "2026-12-21T13:00:00+08:00",
+      "deadlineLabel": "项目提交截止",
+      "eligibility": "13 岁及以上学生，个人或至多 4 人组队，适用赛事地区限制。",
+      "action": "选一个赛道，提交公开代码仓库、2 至 3 分钟演示视频和作品说明；减废赛道另说明拟解决的问题及效果衡量方法。",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
+      "note": "奖项区标示的 7,800 美元含服务额度。现金金额按各奖项的明细计算。",
+      "secondary": "https://arbiter-hacks-v1.devpost.com/rules"
+    },
+    {
+      "kind": "event",
+      "format": "线上",
+      "evidence": "official",
+      "id": "weibo-zengziyan-interaction-2026-12",
+      "title": "曾子言 · 12 月互动红包",
+      "platform": "微博",
+      "skill": "社交互动",
+      "mode": "performance",
+      "rewardType": "cash",
+      "reward": "月互动排名 1–5 名每人 100 元，6–10 名每人 50 元，11–20 名每人 25 元；月榜前 50 名另有随机红包。",
+      "startsAt": null,
+      "startLabel": "互动开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "互动排名截止",
+      "eligibility": "参与博主曾子言的 12 月互动月榜。",
+      "action": "通过公告所列超话查看活动，参与博主互动并按月榜名次领取相应红包。",
+      "url": "https://sina.cn/news/detail/5371421167717295.html",
+      "note": "由博主个人发起。正文未列起始时刻、互动计分细则及具体领取流程。"
     }
   ],
-  "updatedAt": "2026-12-05T18:00:03+08:00"
+  "updatedAt": "2026-12-06T00:06:35+08:00"
 }
