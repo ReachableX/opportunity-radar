@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-06",
+  "checkedOn": "2026-12-08",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -1000,7 +1000,48 @@
       "action": "通过公告所列超话查看活动，参与博主互动并按月榜名次领取相应红包。",
       "url": "https://sina.cn/news/detail/5371421167717295.html",
       "note": "由博主个人发起。正文未列起始时刻、互动计分细则及具体领取流程。"
+    },
+    {
+      "id": "devpost-hetic-founders-2026",
+      "title": "HETIC · 为创业者开发 AI 智能体",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "cash",
+      "reward": "团队现金奖共 1,000 欧元，大奖 600 欧元、亚军 250 欧元、批判性思维设计奖 150 欧元。",
+      "startsAt": "2026-11-16T16:00:00+08:00",
+      "startLabel": "按正式规则开始提交",
+      "deadline": "2026-12-19T00:00:00+08:00",
+      "deadlineLabel": "按正式规则提交截止",
+      "format": "线上",
+      "eligibility": "成年在读高校学生，2 至 4 人组队，每人限一队；领奖需提供在读证明。",
+      "action": "用免费可访问的模型做能为创业任务节省时间的智能体，保留人工审核步骤。提交英文项目页、可测试的作品、演示视频、架构图、AI 使用说明及节时报告，按规则补齐材料。",
+      "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+      "secondary": "https://ai-agents-founders-hetic-26.devpost.com/rules",
+      "note": "北京时间按正式规则和活动正文换算；Devpost 赛程表另列 11 月 4 日 13:00 开放、12 月 19 日 06:00 截止，比规则晚 6 小时截稿。",
+      "evidence": "official"
+    },
+    {
+      "id": "weibo-jiangxiaolang-fans-2026-12",
+      "title": "疆小浪宠粉节 · 12 月互动榜",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "社交互动",
+      "mode": "performance",
+      "rewardType": "cash",
+      "reward": "前五名依次获 50、30、20、20、10 元现金红包；第 6 至 10 名各 5 元，均须达到对应互动值。",
+      "startsAt": null,
+      "startLabel": "互动开始",
+      "deadline": "2026-12-31T22:00:00+08:00",
+      "deadlineLabel": "互动排名截止",
+      "format": "线上",
+      "eligibility": "@新疆前沿风尚 的铁粉：排名前五须互动值至少 3,000，第 6 至 10 名须至少 1,500。",
+      "action": "仅对该账号当月的微博直接评论、转发或点赞；快转和回复他人评论不计入。",
+      "url": "https://weibo.com/2/detail/5372494216435176",
+      "note": "12 月 4 日发布的公告给出了月榜截止时刻，未明确开始日期。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-06T00:06:35+08:00"
+  "updatedAt": "2026-12-08T06:02:35+08:00"
 }
