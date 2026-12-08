@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-08",
+  "checkedOn": "2026-12-09",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -1083,7 +1083,48 @@
       "secondary": "https://safespace-hacks.devpost.com/rules",
       "note": "规则正文仍列美东时间 11 月 22 日截止，同时明确以 Devpost 赛程表为准。赛程表列北京时间 12 月 10 日 06:00 截止，主办方已发布最后征稿提醒。",
       "evidence": "official"
+    },
+    {
+      "id": "devpost-accessed-hacks-2026",
+      "title": "AccessED Hacks · 教育无障碍原型赛",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "cash",
+      "reward": "冠军项目获 225 美元现金，其余入选项目仅获荣誉。",
+      "startsAt": "2026-10-18T07:45:00+08:00",
+      "startLabel": "按赛程表开放提交",
+      "deadline": null,
+      "deadlineLabel": "作品提交截止（待确认）",
+      "format": "线上",
+      "eligibility": "认可教育机构的在读学生，须符合居住地成年年龄和赛事地区限制，个人或团队均可参加。",
+      "action": "提交针对一项学习障碍的可运行原型，说明目标用户及改善前后的实例，附截图、可访问的演示或录像，披露已有作品与第三方素材。",
+      "url": "https://accessed-hacks.devpost.com/",
+      "secondary": "https://accessed-hacks.devpost.com/rules",
+      "note": "当前是否仍接受投稿待确认。首页正文与正式规则列美东时间 11 月 20 日 17:00（北京时间 11 月 21 日 06:00），赛程表和页首列北京时间 12 月 21 日 06:00。尚未核实主办方延期说明。",
+      "evidence": "official"
+    },
+    {
+      "id": "weibo-jinyikanpan-december-2026",
+      "title": "瑾一看盘 · 12 月互动红包",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "社交互动",
+      "mode": "performance",
+      "rewardType": "cash",
+      "reward": "博主公告称，在 12 月点赞与评论达标 1 万的条件下，前三名各可获 5,000 元现金红包。",
+      "startsAt": null,
+      "startLabel": "互动开始",
+      "deadline": null,
+      "deadlineLabel": "互动截止",
+      "format": "线上",
+      "eligibility": "参与该博主 12 月帖子互动的微博用户。",
+      "action": "按博主公告参与帖子点赞和评论。参与前请核对原帖规则。",
+      "url": "https://weibo.com/2/detail/5371957290732497",
+      "note": "12 月 3 日发帖称月底有机会中奖，未明确起止日、1 万的统计对象或前三名排序方式。金额为博主承诺，实际发放尚待核实。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-08T17:58:46+08:00"
+  "updatedAt": "2026-12-09T00:04:14+08:00"
 }
