@@ -1041,7 +1041,28 @@
       "url": "https://weibo.com/2/detail/5372494216435176",
       "note": "12 月 4 日发布的公告给出了月榜截止时刻，未明确开始日期。",
       "evidence": "official"
+    },
+    {
+      "id": "devpost-forgehacks-dec-2026",
+      "title": "ForgeHacks 12 月学生 AI 开发赛",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "reward": "冠军团队获 93 美元现金，另有赞助商额度和会员。亚军、季军无现金。",
+      "startsAt": "2026-12-21T01:00:00+08:00",
+      "startLabel": "作品提交开放",
+      "deadline": "2026-12-28T01:00:00+08:00",
+      "deadlineLabel": "作品提交截止",
+      "format": "线上",
+      "eligibility": "在读高中生、本科生或研究生，年满 13 岁并符合所在地年龄要求，未满 18 岁需监护人同意。每队 1 至 4 人，受地区资格限制。",
+      "action": "选择一个赛道，开发解决实际问题的 AI 作品。提交项目说明、3 分钟以内的公开演示视频，以及含 README 的 GitHub 源码。已有项目须说明赛期内新增的实质工作。",
+      "url": "https://forgehacks-december-2026.devpost.com/",
+      "secondary": "https://forgehacks-december-2026.devpost.com/rules",
+      "note": "免费参赛。首页所示 29,961 美元含按四人队估算的非现金权益，现金按奖项明细记录。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-08T06:02:35+08:00"
+  "updatedAt": "2026-12-08T11:59:10+08:00"
 }
