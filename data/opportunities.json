@@ -923,7 +923,7 @@
       "title": "SLAY HACKS 2026 · AI 项目开发赛",
       "startsAt": "2026-11-07T13:00:00+08:00",
       "deadline": null,
-      "reward": "分项现金奖共 4,500 美元，其中一等奖 2,000 美元；另有赞助权益。",
+      "reward": "分项现金奖共 4,500 美元，其中一等奖 2,000 美元。全体参赛者可另行领取 500 美元 Adaption 平台额度和一个月 DevSwarm Pro 会员。",
       "eligibility": "活动页限定达到居住地成年年龄的学生，可个人或组队，适用 Devpost 地区限制。",
       "action": "在 Devpost 提交 AI 项目说明、模型或工具使用说明、可访问的演示或视频、截图、代码仓库及运行说明。",
       "url": "https://slayy-hacks.devpost.com/",
@@ -1062,7 +1062,28 @@
       "secondary": "https://forgehacks-december-2026.devpost.com/rules",
       "note": "免费参赛。首页所示 29,961 美元含按四人队估算的非现金权益，现金按奖项明细记录。",
       "evidence": "official"
+    },
+    {
+      "id": "devpost-safespace-hacks-2026",
+      "title": "SafeSpace Hacks · 安全主题原型开发赛",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "cash",
+      "reward": "冠军项目获 280 美元现金。第二至第六名获荣誉表彰。",
+      "startsAt": "2026-10-18T08:15:00+08:00",
+      "startLabel": "按赛程表开放提交",
+      "deadline": "2026-12-10T06:00:00+08:00",
+      "deadlineLabel": "按赛程表提交截止",
+      "format": "线上",
+      "eligibility": "就读于认可教育机构、符合居住地成年年龄及赛事地区限制的学生，可个人或组队，每位队员均须符合条件。",
+      "action": "围绕一个具体的安全问题开发原型。提交项目说明、团队及素材来源、截图和可访问的演示、构建版本或演示录像，说明能为使用者改善什么以及仍有哪些局限。",
+      "url": "https://safespace-hacks.devpost.com/",
+      "secondary": "https://safespace-hacks.devpost.com/rules",
+      "note": "规则正文仍列美东时间 11 月 22 日截止，同时明确以 Devpost 赛程表为准。赛程表列北京时间 12 月 10 日 06:00 截止，主办方已发布最后征稿提醒。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-08T11:59:10+08:00"
+  "updatedAt": "2026-12-08T17:58:46+08:00"
 }
