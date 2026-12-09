@@ -1187,7 +1187,47 @@
       "secondary": "https://zyrelyx-global-ai-hackathon.devpost.com/rules",
       "note": "核心代码和智能体逻辑须在赛期内完成，已有模型、库和模板须注明来源。",
       "evidence": "official"
+    },
+    {
+      "id": "weibo-star-supertopic-creators-dec-2026",
+      "title": "明星超话创作官 · 12 月主题征集",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "reward": "入驻创作官的高热度优质作品有机会额外获得现金激励及钻超福袋，公告正文未列金额。",
+      "startsAt": "2026-12-01",
+      "startLabel": "投稿开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "投稿截止",
+      "format": "线上",
+      "eligibility": "在明星主超话发布原创作品；现金激励面向已入驻的超话创作官。",
+      "action": "选择饭绘、剪辑、饭拍或美工截修赛道，在明星主超话发帖，同时带 #超话创作官# 和对应赛道话题。",
+      "url": "https://www.sina.cn/news/detail/5373563255129360.html",
+      "note": "每人每个赛道限获奖一次，可以不同作品投多个赛道。获奖结果由创作者中心及私信通知。",
+      "evidence": "official"
+    },
+    {
+      "id": "weibo-reading-supertopic-creators-dec-2026",
+      "title": "读书超话创作官 · 12 月原创征集",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "reward": "投稿有机会分享创作激励、获得共创礼盒。公告列有创作激励金和流量推荐，未公布个人金额。",
+      "startsAt": null,
+      "startLabel": "投稿开始",
+      "deadline": null,
+      "deadlineLabel": "投稿截止",
+      "format": "线上",
+      "eligibility": "面向读书领域超话创作官及有意入驻的创作者。",
+      "action": "在活动超话发布同人图文、视频、原创人物赏析、书单推荐或手作等作品。发布后可向读书超话社区私信投稿链接。",
+      "url": "https://www.sina.cn/news/detail/5371381105561188.html",
+      "note": "12 月 1 日公告只注明为 12 月活动，正文未明确投稿起止日期。带 #超话创作官# 可参与流量推荐。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-09T12:04:46+08:00"
+  "updatedAt": "2026-12-09T18:03:42+08:00"
 }
