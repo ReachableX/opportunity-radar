@@ -1145,7 +1145,49 @@
       "secondary": "https://stem-for-tomorrow.devpost.com/rules",
       "note": "按正式规则换算的北京时间为 12 月 19 日 15:59，赛程表和首页倒计时列 16:00。作品须包含在赛期内完成的实质性原创工作。",
       "evidence": "official"
+    },
+    {
+      "id": "xiaohongshu-world-beyond-ciqing-2026",
+      "title": "《世界之外》此情久长 · 小红书创作激励",
+      "platform": "小红书",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "rewardType": "cash",
+      "reward": "两赛道合计 10 万元。此情久长赛道人气奖 10 名各 2,000 元、心动奖 20 名各 1,000 元、优秀奖 30 名各 500 元，符合条件的投稿另可瓜分 3 万元。无限副本无限爱赛道评出 30 名，各 500 元。",
+      "startsAt": "2026-12-08",
+      "startLabel": "投稿开始",
+      "deadline": "2027-01-12",
+      "deadlineLabel": "投稿截止",
+      "format": "线上",
+      "eligibility": "在小红书参与对应赛道的《世界之外》创作者。",
+      "action": "在小红书搜索「世界之外」，从置顶活动查看规则。投稿带 #世界之外 并按所选赛道加 #世界之外此情久长 或 #无限副本无限爱。",
+      "url": "https://sina.cn/news/detail/5373791519113798.html",
+      "secondary": "https://www.taptap.cn/moment/879094345859337723",
+      "note": "与创作匠活动互斥。携带 #马上启动世界之外 的作品默认无法参与本活动评选奖。",
+      "evidence": "official"
+    },
+    {
+      "id": "devpost-zyrelyx-global-ai-2026",
+      "title": "Zyrelyx 全球 AI 智能体开发赛",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "cash",
+      "reward": "主办方奖项页列示 1 个获奖名额，现金奖 15,000 美元。",
+      "startsAt": "2026-12-01T13:00:00+08:00",
+      "startLabel": "开发与提交开始",
+      "deadline": "2026-12-31T23:15:00+08:00",
+      "deadlineLabel": "作品提交截止",
+      "format": "线上",
+      "eligibility": "符合居住地成年年龄及赛事地区限制的学生可个人参赛或最多四人组队，每人限一队、一件作品。",
+      "action": "提交可部署运行的智能体或多智能体应用、端到端演示视频、代码或可供评审检查的技术文档，说明架构、工具集成、异常处理和运行方法。",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "secondary": "https://zyrelyx-global-ai-hackathon.devpost.com/rules",
+      "note": "核心代码和智能体逻辑须在赛期内完成，已有模型、库和模板须注明来源。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-09T06:05:52+08:00"
+  "updatedAt": "2026-12-09T12:04:46+08:00"
 }
