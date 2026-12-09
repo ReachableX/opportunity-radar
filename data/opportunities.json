@@ -1309,7 +1309,49 @@
       "url": "https://tianchi.aliyun.com/competition/entrance/532510/introduction",
       "secondary": "https://tianchi.aliyun.com/competition/ctf/",
       "note": "天池列表显示可报名，赛事结束日期为 2026 年 12 月 31 日。未核实本赛季单独的报名和交卷截止时间，奖项分配亦待确认。"
+    },
+    {
+      "id": "taptap-spotlight-playtest-2026",
+      "title": "聚光灯 GameJam 入围作品试玩分享",
+      "platform": "TapTap",
+      "skill": "内容创作",
+      "mode": "performance",
+      "reward": "每个有效点赞或收藏 0.3 元。小红书单篇曝光或抖音播放达 1,000、B 站播放达 500，可另得 5 元。税前每篇最多 1,000 元，每人本期最多 5,000 元。",
+      "startsAt": "2026-12-01",
+      "startLabel": "内容发布开始",
+      "deadline": "2026-12-11T23:59:00+08:00",
+      "deadlineLabel": "发布及数据回传截止",
+      "eligibility": "所有 TapTap 用户可参与。领奖须在活动期内于 TapTap 论坛发帖并保留，绑定与实名认证一致的支付宝。",
+      "action": "试玩 30 款入围游戏中的作品，在小红书、抖音或 B 站带 #聚光灯游戏创作挑战 发布原创体验，用官方表单回传数据截图。",
+      "url": "https://www.taptap.cn/moment/875466904972562017?group_id=792849",
+      "secondary": "https://jinshuju.com/f/bW6PWn",
+      "note": "发布后 365 天内须保留作品。逾期回传不结算，同一内容不能同时参与其他商单。",
+      "kind": "event",
+      "rewardType": "cash",
+      "format": "线上",
+      "evidence": "official"
+    },
+    {
+      "id": "devpost-pico-space-program-2027",
+      "title": "PICO Space Program · XR 空间应用开发赛",
+      "platform": "Devpost",
+      "skill": "开发",
+      "mode": "contest",
+      "reward": "规则列示奖项总值 51,000 美元，Android 赛道冠军奖金 10,000 美元，Unity 赛道冠军奖金 5,000 美元。",
+      "startsAt": "2026-11-18T22:00:00+08:00",
+      "startLabel": "报名及提交开放",
+      "deadline": "2027-02-02T04:00:00+08:00",
+      "deadlineLabel": "报名及提交截止",
+      "eligibility": "个人须年满 18 岁且达到当地成年年龄，并合法居住在规则列出的地区。中国大陆居民仅可按规则作为无奖金资格的队员参与，队伍须由合资格成员代表。",
+      "action": "加入指定 Discord，在 Devpost 提交可在 PICO 设备或官方模拟器运行的空间应用，附 APK、GitHub 仓库、项目说明及公开的 YouTube 演示视频。",
+      "url": "https://pico-space-program.devpost.com/",
+      "secondary": "https://pico-space-program.devpost.com/rules",
+      "note": "按 12 月 8 日修订的正式规则，原社交传播奖已改为五个大学杯奖项。",
+      "kind": "event",
+      "rewardType": "cash",
+      "format": "线上",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-10T00:03:46+08:00"
+  "updatedAt": "2026-12-10T05:57:50+08:00"
 }
