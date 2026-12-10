@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-11",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -1557,7 +1557,49 @@
       "url": "https://cloud9.devpost.com/",
       "secondary": "https://cloud9.devpost.com/rules",
       "note": "三个方向为《无畏契约》战术分析、《英雄联盟》赛前分析与选人管理，以及现场展台小游戏。"
+    },
+    {
+      "kind": "event",
+      "mode": "contest",
+      "format": "线上",
+      "startLabel": "投稿开始",
+      "deadlineLabel": "投稿截止",
+      "rewardType": "mixed",
+      "evidence": "official",
+      "id": "hoyoverse-petit-planet-snowfall-s1-2026",
+      "title": "《星布谷地》四季创作活动 S1 · 沐雪季",
+      "platform": "HoYoverse",
+      "skill": "内容创作",
+      "reward": "官方公告确认有现金、游戏内奖励及官方周边，现金分档金额待核实。",
+      "startsAt": "2026-12-04",
+      "deadline": "2027-01-31",
+      "eligibility": "面向《星布谷地》创作者，作品须符合所选赛道要求。",
+      "action": "在主题创作挑战中分享冬日星球设计或同人作品，或选择创作激励计划投稿。通过官方公告的活动入口参与。",
+      "url": "https://planet.hoyoverse.com/zh-cn/news/167638",
+      "secondary": "https://hoyo.link/YJqVTnoez",
+      "note": "HoYoverse 国际活动。2027 年 2 月 1 日至 21 日评审，2 月 22 日至 3 月 1 日公示。规则页本次未能读取，投稿窗口按官方公告保留到日期。"
+    },
+    {
+      "kind": "event",
+      "mode": "contest",
+      "format": "线上",
+      "startLabel": "投稿开始",
+      "deadlineLabel": "投稿截止",
+      "rewardType": "mixed",
+      "evidence": "official",
+      "id": "devpost-cognizant-open-agentic-web-2026",
+      "title": "Open Agentic Web Challenge · 开放智能体网站开发赛",
+      "platform": "Devpost",
+      "skill": "开发",
+      "reward": "前三名现金奖依次为 5,000、3,000、2,000 美元，另有 Otari 使用额度及周边。",
+      "startsAt": "2026-11-12T12:00:00+08:00",
+      "deadline": "2027-01-12T00:00:00+08:00",
+      "eligibility": "符合地区限制且达到居住地成年年龄的个人、符合条件的团队或机构。主办方与合作伙伴员工仅可角逐员工奖。",
+      "action": "开发符合赛事规范的公开智能体网站，提供网络描述 JSON、浏览器运行组件和交互界面。在 Devpost 提交网址、说明、截图及本人讲解的两分钟以内公开 YouTube 演示。",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "secondary": "https://cognizant-agenticweb.devpost.com/rules",
+      "note": "提交材料须使用英语或附英文翻译。截止为北京时间 1 月 12 日零点。"
     }
   ],
-  "updatedAt": "2026-12-10T23:59:31+08:00"
+  "updatedAt": "2026-12-11T06:00:56+08:00"
 }
