@@ -1744,7 +1744,48 @@
       "action": "影视混剪带 #影视神仙剪刀手 或指定话题投影视区；明星混剪带 #明星安利官 投娱乐区。",
       "url": "https://www.bilibili.com/read/cv53523984/",
       "note": "每周五统计上一自然周数据。全活动数据统计截至 2027 年 1 月 1 日 24:00，优质奖名单于 1 月 31 日前公布。"
+    },
+    {
+      "skill": "内容创作",
+      "format": "线上",
+      "evidence": "official",
+      "rewardType": "mixed",
+      "id": "xiaohongshu-jikunhuangye-launch-2026",
+      "title": "《饥困荒野》小红书原创笔记激励",
+      "platform": "小红书",
+      "kind": "event",
+      "mode": "performance",
+      "startsAt": "2026-11-24T09:00:00+08:00",
+      "startLabel": "投稿开始",
+      "deadline": "2027-01-03T23:59:00+08:00",
+      "deadlineLabel": "投稿截止",
+      "reward": "12 万元现金总奖池，按笔记数据评选。活动页另有积分抽奖和道具兑换。",
+      "eligibility": "与游戏有关的原创图文或短视频，包括攻略、家园建造或同人创作。",
+      "action": "发布笔记，带 #饥困荒野、#饥荒手游1124上线、#一起来玩饥荒手游，并挂载「饥困荒野」组件。",
+      "url": "https://www.taptap.cn/moment/880544037159831550",
+      "note": "官方未列单篇奖金。关注游戏官号并绑定游戏角色可领取联动头像框。"
+    },
+    {
+      "skill": "内容创作",
+      "format": "线上",
+      "evidence": "official",
+      "rewardType": "mixed",
+      "id": "jikunhuangye-jizhituan-creator-program",
+      "title": "《饥困荒野》饥智团创作者招募",
+      "platform": "饥困荒野",
+      "kind": "program",
+      "mode": "performance",
+      "startsAt": null,
+      "startLabel": "招募开始",
+      "deadline": null,
+      "deadlineLabel": null,
+      "reward": "符合要求的创意图文、视频及地图玩法作品有机会获得现金激励和游戏内奖励，单件金额未公布。",
+      "eligibility": "面向游戏玩家和内容创作者，填写招募问卷，由运营方分批审核。",
+      "action": "通过官方问卷报名，按照招募说明在内容平台带 #饥困荒野 和 #饥困荒野饥智团 发布作品。",
+      "url": "https://www.taptap.cn/moment/803980016214870354",
+      "secondary": "https://wj.qq.com/s2/26498732/xll1/",
+      "note": "官方说明长期开放报名，下一批入选名单另行通知。"
     }
   ],
-  "updatedAt": "2026-12-13T00:03:06+08:00"
+  "updatedAt": "2026-12-13T06:01:53+08:00"
 }
