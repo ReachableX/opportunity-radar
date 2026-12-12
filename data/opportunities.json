@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-12",
+  "checkedOn": "2026-12-13",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -1682,7 +1682,69 @@
       "eligibility": "在抖音按该赛道的投稿要求参与。",
       "url": "https://ak.hypergryph.com/news/8560",
       "note": "按鹰角官方公告的起止时间收录。各赛道现金金额未在总公告中列明。"
+    },
+    {
+      "kind": "event",
+      "mode": "contest",
+      "format": "线上",
+      "evidence": "official",
+      "startLabel": "投稿开始",
+      "deadlineLabel": "投稿截止",
+      "id": "qianwen-ai-contest-aigc-2026",
+      "platform": "千问",
+      "title": "千问 AI 创造大赛 · AIGC 视频赛道",
+      "skill": "视频",
+      "rewardType": "mixed",
+      "reward": "最佳创作奖 5 人各 20,000 元，新锐奖 40 人各 2,000 元，校园最佳奖 5 人各 1,000 元。另有创作积分及按平台互动门槛发放的基础激励。",
+      "startsAt": null,
+      "deadline": "2026-12-15",
+      "eligibility": "至少 70% 的内容由千问创作生成。提交 30 秒至 5 分钟的 16:9 视频，至少 720p，MOV 或 MP4 格式。",
+      "action": "在抖音、小红书、B站或视频号公开发布，带 #千问AI创造大赛 和 #千问创作AIGC大赛，再回活动问卷填写发布链接。作品公开保留 180 天。",
+      "url": "https://b.qianwen.com/apps/KinRJzhzq/routes/contest?tab=aigc",
+      "secondary": "https://b.qianwen.com/apps/KinRJzhzq/routes/contest",
+      "note": "官方赛程仅列征稿截止日期和「即日起」。互动数据于北京时间 12 月 15 日 18:00 截止统计。12 月 24 日至 26 日公示结果。"
+    },
+    {
+      "kind": "event",
+      "mode": "contest",
+      "format": "线上",
+      "evidence": "official",
+      "startLabel": "投稿开始",
+      "deadlineLabel": "投稿截止",
+      "id": "qianwen-ai-contest-miniapp-2026",
+      "platform": "千问",
+      "title": "千问 AI 创造大赛 · 千问 Go! 小应用赛道",
+      "skill": "开发",
+      "rewardType": "mixed",
+      "reward": "按获奖作品发放税前现金奖励，团队共享一份。另有千问会员等权益，现金分档金额待核实。",
+      "startsAt": null,
+      "deadline": "2026-12-15",
+      "eligibility": "可个人或组队，用千问 Go! 或电脑工作模式开发 H5 或 HTML 网页应用。团队须填成员姓名与学校。",
+      "action": "发布小红书作品笔记，在赛事页提交应用分享链接、源文件、笔记链接和演示录屏。",
+      "url": "https://b.qianwen.com/apps/KinRJzhzq/routes/contest?tab=coding",
+      "secondary": "https://b.qianwen.com/apps/KinRJzhzq/routes/contest",
+      "note": "官方赛程仅列「即日起」。12 月 16 日至 21 日评审，12 月 22 日至 24 日公示。"
+    },
+    {
+      "kind": "event",
+      "mode": "contest",
+      "format": "线上",
+      "evidence": "official",
+      "startLabel": "投稿开始",
+      "deadlineLabel": "投稿截止",
+      "id": "bili-film-editors-13-2026",
+      "platform": "哔哩哔哩",
+      "title": "神仙剪刀手 13.0 · 影视与明星混剪征稿",
+      "skill": "视频",
+      "rewardType": "cash",
+      "reward": "每周选 12 条优质稿件，每条 300 贝壳，每人每周最多两条获评优。另设按播放量和投稿量瓜分的周奖，贝壳按平台规则提现。",
+      "startsAt": "2026-10-19",
+      "deadline": "2026-12-27",
+      "eligibility": "影视混剪至少 60 秒，明星混剪至少 30 秒，按各赛道规定添加话题。",
+      "action": "影视混剪带 #影视神仙剪刀手 或指定话题投影视区；明星混剪带 #明星安利官 投娱乐区。",
+      "url": "https://www.bilibili.com/read/cv53523984/",
+      "note": "每周五统计上一自然周数据。全活动数据统计截至 2027 年 1 月 1 日 24:00，优质奖名单于 1 月 31 日前公布。"
     }
   ],
-  "updatedAt": "2026-12-12T18:06:33+08:00"
+  "updatedAt": "2026-12-13T00:03:06+08:00"
 }
