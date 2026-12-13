@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-13",
+  "checkedOn": "2026-12-14",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -1847,7 +1847,28 @@
       "action": "按赛道带 #二重螺旋汽笛为谁而鸣二创 或 #二重螺旋汽笛为谁而鸣攻略 投稿，然后在官方公告下回复论坛昵称、ID、稿件截图和链接。",
       "url": "https://www.taptap.cn/moment/876798102525182009",
       "note": "2027 年 2 月 22 日在原帖公布结果。获奖者须在公示后 7 个工作日内联系皎皎小助手登记领奖。"
+    },
+    {
+      "id": "weibo-music-year-in-review-2026",
+      "title": "乐趣正在发声 · 年度音乐故事征集",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "reward": "入选内容有机会获得现金奖励及官方流量扶持。单项金额和名额尚未核实。",
+      "format": "线上",
+      "evidence": "official",
+      "startsAt": "2026-12-08",
+      "startLabel": "征集开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "投稿截止",
+      "eligibility": "面向分享个人年度音乐记忆的微博用户。",
+      "action": "在微博带 #乐趣正在发声# 发布年度歌单、专辑推荐、演出现场记录或个人音乐故事。",
+      "url": "https://weibo.com/2/detail/5373808799388606",
+      "secondary": "https://weibo.com/2/detail/5373808963749497",
+      "note": "微博音乐于 12 月 8 日宣布即日起征集，微博演出同步发布。奖励细则以原帖海报为准。"
     }
   ],
-  "updatedAt": "2026-12-13T18:03:55+08:00"
+  "updatedAt": "2026-12-14T00:04:24+08:00"
 }
