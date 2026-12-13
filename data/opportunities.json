@@ -1785,7 +1785,49 @@
       "url": "https://www.taptap.cn/moment/803980016214870354",
       "secondary": "https://wj.qq.com/s2/26498732/xll1/",
       "note": "官方说明长期开放报名，下一批入选名单另行通知。"
+    },
+    {
+      "id": "pixmax-vidu-q4-comic-contest-2026",
+      "title": "Pixmax × Vidu AI 漫剧创作大赛",
+      "platform": "Pixmax × Vidu",
+      "kind": "event",
+      "skill": "视频",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "startsAt": "2026-11-30",
+      "startLabel": "投稿开始",
+      "deadline": "2026-12-15",
+      "deadlineLabel": "投稿截止",
+      "reward": "税前现金奖池 1 万元，最佳作品 1 名获 3000 元，最佳创意 3 名各获 1000 元，社媒爆款 8 名各获 500 元。另有创作积分。",
+      "eligibility": "个人或团队均可报名。原创视频至少 1 分钟，主体须使用 Pixmax 内的 Vidu Q4 制作。",
+      "action": "在官方表单报名，通过审核后将作品发到抖音、小红书、B站、视频号、X 或 YouTube，带齐规则指定的三个话题，再填写作品提交问卷。",
+      "url": "https://www.pixmax.cn/news/post-134.html",
+      "secondary": "https://pixmax-ai.feishu.cn/share/base/form/shrcnGtcsJiBX1821Voo0qvIllb",
+      "note": "12 月 21 日公布获奖名单。符合另行列明的发布平台、时长、标识和点赞门槛时，还可单独申报超创计划奖励。",
+      "format": "线上",
+      "evidence": "official"
+    },
+    {
+      "id": "flova-tutorial-creator-program",
+      "title": "Flova 精选作者团 · 教程创作招募",
+      "platform": "Flova AI",
+      "kind": "program",
+      "skill": "内容创作",
+      "mode": "performance",
+      "rewardType": "mixed",
+      "startsAt": null,
+      "startLabel": "招募开始",
+      "deadline": null,
+      "deadlineLabel": null,
+      "reward": "普通任务的基础激励示例为 200 元现金加 100 元官方投流费用。通过审核后按当期任务结算，自然互动可另获阶梯奖励，现金金额为税前。",
+      "eligibility": "优先审核粉丝数达 1000 或单篇教程获赞达 1000 的创作者，有优秀教程案例或垂类影响力也可申请。",
+      "action": "从招募页申请，入选后自选每周任务。视频至少 60 秒且教程占一半以上，图文至少 6 张且教程相关内容占八成以上，均须展示产品界面。",
+      "url": "https://www.flova.ai/zh-CN/activity/excellent-creator-recruitment-program/",
+      "secondary": "https://flova-team.feishu.cn/share/base/form/shrcnIKCJRgl3LBJYHDZGC59Pue",
+      "note": "面向抖音、B站、小红书等平台。发布当天回传链接，第 7 天按任务要求提交后台录屏。招募页未列统一起止日期。",
+      "format": "线上",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-13T06:01:53+08:00"
+  "updatedAt": "2026-12-13T12:00:06+08:00"
 }
