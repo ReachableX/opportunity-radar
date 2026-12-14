@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-14",
+  "checkedOn": "2026-12-15",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -2051,7 +2051,49 @@
       "action": "在微博的大 V 专属热点创作中心选取剧集、电影、综艺或音乐热点，带指定话题发博。5 元档需围绕观点解读、前排视角或热点二创。",
       "url": "https://weibo.com/2/detail/5374990389872310",
       "note": "微博台网于 12 月 11 日更新片单。公告未列本期起止日。"
+    },
+    {
+      "format": "线上",
+      "evidence": "official",
+      "id": "tencent-ardot-ai-flavor-2026",
+      "title": "腾讯设计 Ardot「救救我的AI味儿」改造大赛",
+      "platform": "腾讯设计 Ardot",
+      "kind": "event",
+      "skill": "设计",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "startsAt": "2026-11-20",
+      "startLabel": "作品征集开始",
+      "deadline": "2026-12-20T23:59:00+08:00",
+      "deadlineLabel": "作品提交截止",
+      "reward": "两个赛道共 42,000 元现金、10 万 AI 积分。每赛道一等奖 1 万元（1 名）、二等奖 5,000 元（1 名）、三等奖 3,000 元（2 名），另有积分奖励。",
+      "eligibility": "作品须原创，不能同时参加竞品赛事。提交完整可分层的 Ardot 设计稿。",
+      "action": "从 UI 或营销设计赛道挑选官方样本，在 Ardot 内改造；在小红书、抖音或视频号分享作品和设计思路，再填写报名表，提交设计稿链接和说明。",
+      "url": "https://activity.ardot.tencent.com/ai-flavor/",
+      "secondary": "https://doc.weixin.qq.com/doc/w3_AJsAbgY0AAgCNrEFHp7OhSN0CxshD?scode=AJEAIQdfAAo1yFhRsKAJsAbgY0AAg",
+      "note": "官方赛程安排 12 月 30 日评审与公示。活动主页可核实赛程、奖金与评审标准，独立规则文档本次未能读取。"
+    },
+    {
+      "format": "线上",
+      "evidence": "official",
+      "id": "devpost-frostbyte-2027",
+      "title": "FrostByte · 中学生医疗 AI 黑客松",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "startsAt": "2027-01-03T02:00:00+08:00",
+      "startLabel": "开发及项目提交开始",
+      "deadline": "2027-01-17T15:45:00+08:00",
+      "deadlineLabel": "项目提交截止",
+      "reward": "前三名团队分别获现金 250、150、100 美元，另各获等额 Vraelis 额度及软件权益。个人推荐奖 25 美元，并列者平分。",
+      "eligibility": "面向全球 6 至 12 年级学生，未满 18 岁须监护人同意，可个人或最多 4 人组队，免费参加。",
+      "action": "在 Devpost 注册并填主办方报名表。开赛后按公布题目开发医疗 AI 原型，提交说明、演示视频、代码仓库及 AI 工具和数据集清单。禁止使用真实患者数据。",
+      "url": "https://frost-byte.devpost.com/",
+      "secondary": "https://frost-byte.devpost.com/rules",
+      "note": "已开放报名。推荐奖按验证注册人数评选，北京时间 1 月 3 日 01:00 截止，比项目开发开始早一小时。"
     }
   ],
-  "updatedAt": "2026-12-14T17:58:49+08:00"
+  "updatedAt": "2026-12-15T00:02:31+08:00"
 }
