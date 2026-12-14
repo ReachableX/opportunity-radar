@@ -2093,7 +2093,28 @@
       "url": "https://frost-byte.devpost.com/",
       "secondary": "https://frost-byte.devpost.com/rules",
       "note": "已开放报名。推荐奖按验证注册人数评选，北京时间 1 月 3 日 01:00 截止，比项目开发开始早一小时。"
+    },
+    {
+      "id": "bilibili-arc-raiders-test-2026",
+      "title": "《弧光猎人》同频测试创作者激励计划",
+      "platform": "哔哩哔哩",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "rewardType": "cash",
+      "startsAt": "2026-11-22",
+      "startLabel": "平台所列活动开始",
+      "deadline": "2027-01-24",
+      "deadlineLabel": "平台所列活动结束",
+      "format": "线上",
+      "reward": "B 站活动列表标注万元奖金。单人奖金、名额及发放条件尚未核实。",
+      "eligibility": "创作者资格以活动页当期规则为准。",
+      "action": "从 B 站《弧光猎人》同频测试激励计划进入，核对视频或直播创作任务与领奖条件。",
+      "url": "https://live.bilibili.com/blackboard/era/Ce6aFj1zv5tnMBpk.html",
+      "secondary": "https://www.bilibili.com/blackboard/activity-list.html",
+      "evidence": "official",
+      "note": "起止日期为 B 站公布的整场活动区间，具体投稿截止未确认。游戏测试资格领取与观看抽奖另有期限。"
     }
   ],
-  "updatedAt": "2026-12-15T00:02:31+08:00"
+  "updatedAt": "2026-12-15T05:58:06+08:00"
 }
