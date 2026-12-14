@@ -2010,7 +2010,48 @@
       "action": "关注广场官方账号，每篇原创正文超过 20 字，同时带 #每日来晒 和当日指定热点话题。每周至少 3 篇有效帖可参评优质榜。",
       "url": "https://www.gate.com/zh/announcements/article/103072",
       "note": "积分按周独立结算，体验券档位有名额限制。"
+    },
+    {
+      "format": "线上",
+      "evidence": "official",
+      "id": "fireworks-nexus-ultrafast-2026",
+      "title": "Fireworks Ultra-fast Buildathon · Nexus 应用开发赛",
+      "platform": "Fireworks AI",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "cash",
+      "startsAt": "2026-12-14",
+      "startLabel": "开发开始",
+      "deadline": "2026-12-21T15:59:00+08:00",
+      "deadlineLabel": "项目提交截止",
+      "reward": "项目奖共 9 万美元，另设 1 万美元附加奖，总额最高 10 万美元。创业组与独立开发组各分两个模型类别，单个类别冠军分别为 1.6 万、1.1 万美元。",
+      "eligibility": "可个人或最多 5 人组队；每位成员须年满 18 岁并达到当地成年年龄，单独注册且获批。所在地须可使用所选服务，领奖另受地区条件限制。",
+      "action": "赛期内用 Fireworks Nexus 开发新项目，通过 HackerSquad 提交项目说明、公开 GitHub 仓库和演示视频，并私下提交各成员脱敏的 Nexus 使用证明。",
+      "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
+      "secondary": "https://ultra-fast-buildathon.fireworks.ai/prize",
+      "note": "开发开始仅公布日期。核实 Nexus 使用情况后才有获奖资格；支付与地区资格以主办方确认为准。"
+    },
+    {
+      "format": "线上",
+      "evidence": "official",
+      "id": "weibo-entertainment-content-list-2026",
+      "title": "文娱作品片单激励 · 剧影音综热点创作",
+      "platform": "微博",
+      "kind": "program",
+      "skill": "内容创作",
+      "mode": "performance",
+      "rewardType": "cash",
+      "startsAt": null,
+      "startLabel": "投稿开始",
+      "deadline": null,
+      "deadlineLabel": null,
+      "reward": "单条热文指数超过 1000 可获 20 元；超过 200 且不超过 1000，同时符合指定方向的博文可获 5 元。",
+      "eligibility": "面向微博金橙 V 账号，须使用当期指定片单话题词。",
+      "action": "在微博的大 V 专属热点创作中心选取剧集、电影、综艺或音乐热点，带指定话题发博。5 元档需围绕观点解读、前排视角或热点二创。",
+      "url": "https://weibo.com/2/detail/5374990389872310",
+      "note": "微博台网于 12 月 11 日更新片单。公告未列本期起止日。"
     }
   ],
-  "updatedAt": "2026-12-14T12:03:55+08:00"
+  "updatedAt": "2026-12-14T17:58:49+08:00"
 }
