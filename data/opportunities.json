@@ -2219,7 +2219,49 @@
       "url": "https://www.taptap.cn/moment/881912976888565350",
       "secondary": "https://www.taptap.cn/moment/878018282467099851",
       "note": "正式公告标题写「拾光季」，正文、游戏内报名入口及前期官方预告均写「汇星季」。实际授奖名额可能少于公布名额。"
+    },
+    {
+      "evidence": "official",
+      "id": "devpost-moss-inference-bengaluru-2027",
+      "title": "Moss Inference 实时 AI 智能体开发赛 · 班加罗尔站",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "format": "线上开发，印度班加罗尔现场决赛",
+      "startsAt": "2027-01-13T13:00:00+08:00",
+      "startLabel": "Devpost 赛程所列提交开放",
+      "deadline": "2027-01-19T19:30:00+08:00",
+      "deadlineLabel": "Devpost 赛程所列提交截止",
+      "reward": "班加罗尔站公布的总奖池为 5 万印度卢比，包含现金及模型额度。前五名现金依次为 10,000、7,000、5,000、3,000、1,000 印度卢比，另各获模型额度。",
+      "eligibility": "Devpost 要求达到居住地成年年龄并符合地区限制。每队 1–4 人，免费参赛，须能使用 Moss Inference。",
+      "action": "在 HiDevs 选择班加罗尔站及一个赛道，首轮交架构方案。入围后开发语音、个人或长任务智能体，提交带运行说明的代码和演示，展示实测首个 token 延迟低于 200 毫秒。",
+      "url": "https://moss-inference-hackathon-blb.devpost.com/",
+      "secondary": "https://moss-inference-hackathon-blb.devpost.com/rules",
+      "note": "2026 年 12 月 24 日线上启动，2027 年 1 月 24 日现场决赛。实际投稿入口为 HiDevs，该页本次未返回正文，首轮架构方案的独立截止时间待确认。"
+    },
+    {
+      "evidence": "official",
+      "id": "weibo-supertopic-creator-program",
+      "title": "微博超话创作官 · 每月创作激励",
+      "platform": "微博",
+      "kind": "program",
+      "skill": "内容创作",
+      "mode": "performance",
+      "rewardType": "variable",
+      "format": "线上",
+      "startsAt": null,
+      "startLabel": null,
+      "deadline": null,
+      "deadlineLabel": null,
+      "reward": "每月设创作激励活动，部分赛道有现金奖励。金额及入选条件按当期活动公布，另有流量扶持和展示机会。",
+      "eligibility": "面向超话原创作者，覆盖同人图文、饭拍、影视剪辑、游戏攻略、赛场摄影等内容。",
+      "action": "入驻超话创作官，在创作官灵感中心查看当月企划，按所选活动的主题和要求发布作品。",
+      "url": "https://www.sina.cn/news/detail/5369583976320136.html",
+      "secondary": "https://www.sina.cn/news/detail/5297338634470735.html",
+      "note": "本条为长期计划入口。主办方未列计划起止日期，具体月份的活动另行记录；奖金须经审核。"
     }
   ],
-  "updatedAt": "2026-12-16T00:00:14+08:00"
+  "updatedAt": "2026-12-16T06:00:47+08:00"
 }
