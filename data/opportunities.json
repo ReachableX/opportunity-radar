@@ -2114,7 +2114,28 @@
       "secondary": "https://www.bilibili.com/blackboard/activity-list.html",
       "evidence": "official",
       "note": "起止日期为 B 站公布的整场活动区间，具体投稿截止未确认。游戏测试资格领取与观看抽奖另有期限。"
+    },
+    {
+      "id": "devpost-inceptrix-3-2027",
+      "title": "INCEPTRIX 3.0 · 大学生创意与原型赛",
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "format": "线上初赛，印度班加罗尔现场决赛",
+      "startsAt": "2026-11-01",
+      "startLabel": "首轮报名及提交开放",
+      "deadline": "2026-12-24T19:30:00+08:00",
+      "deadlineLabel": "Devpost 首轮提交截止",
+      "reward": "主办方公布总奖池 25 万印度卢比，前三名团队依次获 12.5 万、7.5 万、5 万卢比。另有参赛证书。",
+      "eligibility": "Devpost 限达到居住地成年年龄的高校学生。每队 4–5 人，至少一名女性成员。初赛免费，入围后每队须付 1,000 印度卢比并参加现场决赛。",
+      "action": "线上提交原创项目构想、技术方案、分工与原型演示。入围队伍于 2027 年 2 月 19–20 日在班加罗尔现场展示。",
+      "url": "https://inceptrix-hackathon.devpost.com/",
+      "secondary": "https://inceptrix.in/",
+      "note": "北京时间：Devpost 截止为 12 月 24 日 19:30，主办方官网入口列 12 月 25 日 02:29。目录按 Devpost 入口显示。参赛规则见 https://inceptrix-hackathon.devpost.com/rules 。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-15T05:58:06+08:00"
+  "updatedAt": "2026-12-15T11:57:52+08:00"
 }
