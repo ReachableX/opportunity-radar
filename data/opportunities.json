@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-15",
+  "checkedOn": "2026-12-16",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -1697,12 +1697,12 @@
       "rewardType": "mixed",
       "reward": "最佳创作奖 5 人各 20,000 元，新锐奖 40 人各 2,000 元，校园最佳奖 5 人各 1,000 元。另有创作积分及按平台互动门槛发放的基础激励。",
       "startsAt": null,
-      "deadline": "2026-12-15",
+      "deadline": "2026-12-31",
       "eligibility": "至少 70% 的内容由千问创作生成。提交 30 秒至 5 分钟的 16:9 视频，至少 720p，MOV 或 MP4 格式。",
       "action": "在抖音、小红书、B站或视频号公开发布，带 #千问AI创造大赛 和 #千问创作AIGC大赛，再回活动问卷填写发布链接。作品公开保留 180 天。",
       "url": "https://b.qianwen.com/apps/KinRJzhzq/routes/contest?tab=aigc",
-      "secondary": "https://b.qianwen.com/apps/KinRJzhzq/routes/contest",
-      "note": "官方赛程仅列征稿截止日期和「即日起」。互动数据于北京时间 12 月 15 日 18:00 截止统计。12 月 24 日至 26 日公示结果。"
+      "secondary": "https://weibo.com/2/detail/5376479682367746",
+      "note": "主办方将征集截止日由 12 月 15 日延至 12 月 31 日。互动数据统计截至 12 月 31 日 23:59；更新后的评审期为 2027 年 1 月 4–10 日，公示期为 1 月 11–13 日。"
     },
     {
       "kind": "event",
@@ -1718,12 +1718,12 @@
       "rewardType": "mixed",
       "reward": "按获奖作品发放税前现金奖励，团队共享一份。另有千问会员等权益，现金分档金额待核实。",
       "startsAt": null,
-      "deadline": "2026-12-15",
+      "deadline": "2026-12-31",
       "eligibility": "可个人或组队，用千问 Go! 或电脑工作模式开发 H5 或 HTML 网页应用。团队须填成员姓名与学校。",
       "action": "发布小红书作品笔记，在赛事页提交应用分享链接、源文件、笔记链接和演示录屏。",
       "url": "https://b.qianwen.com/apps/KinRJzhzq/routes/contest?tab=coding",
-      "secondary": "https://b.qianwen.com/apps/KinRJzhzq/routes/contest",
-      "note": "官方赛程仅列「即日起」。12 月 16 日至 21 日评审，12 月 22 日至 24 日公示。"
+      "secondary": "https://weibo.com/2/detail/5376479682367746",
+      "note": "千问延期公告列明小应用和 AIGC 两个赛道，征集截止日由 12 月 15 日延至 12 月 31 日。新公告未列小应用评审和公示日期。"
     },
     {
       "kind": "event",
@@ -2198,7 +2198,28 @@
       "url": "https://syntax-hacks-2026.devpost.com/",
       "secondary": "https://syntax-hacks-2026.devpost.com/rules",
       "note": "奖项页面同时列有赞助服务估值。未将页面展示的 9,420 美元总价值计为可领取现金。"
+    },
+    {
+      "id": "genshin-miliastra-social-2026",
+      "title": "《原神》千星创作赛·汇星季「结伴同游」",
+      "platform": "米哈游",
+      "kind": "event",
+      "skill": "游戏开发",
+      "mode": "contest",
+      "rewardType": "mixed",
+      "format": "线上",
+      "evidence": "official",
+      "startsAt": "2026-12-16",
+      "startLabel": "7.3 版本更新后开放制作投稿",
+      "deadline": "2027-01-18T11:59:59+08:00",
+      "deadlineLabel": "奇域制作投稿截止",
+      "reward": "可提现的一号创作票券按 1:1 兑换人民币。璀璨奇匠奖最多 3 名，各得 5,000 张票券及 6,480 原石。其余含票券奖项每份 500–3,000 张，另有仅发原石的奖项。",
+      "eligibility": "每个原神账号最多投稿 2 个奇域，同一奇域不能跨账号重复投稿。",
+      "action": "在千星沙箱制作具有社交互动体验的奇域，在关卡发布页选择「千星创作赛·汇星季」后发布。提交后不能更换，使用异步互动功能可加分。",
+      "url": "https://www.taptap.cn/moment/881912976888565350",
+      "secondary": "https://www.taptap.cn/moment/878018282467099851",
+      "note": "正式公告标题写「拾光季」，正文、游戏内报名入口及前期官方预告均写「汇星季」。实际授奖名额可能少于公布名额。"
     }
   ],
-  "updatedAt": "2026-12-15T17:59:33+08:00"
+  "updatedAt": "2026-12-16T00:00:14+08:00"
 }
