@@ -2261,7 +2261,27 @@
       "url": "https://www.sina.cn/news/detail/5369583976320136.html",
       "secondary": "https://www.sina.cn/news/detail/5297338634470735.html",
       "note": "本条为长期计划入口。主办方未列计划起止日期，具体月份的活动另行记录；奖金须经审核。"
+    },
+    {
+      "id": "weibo-pel-stimulus-cup-2026",
+      "title": "和平精英刺激杯 · 赛事热点创作悬赏",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "performance",
+      "rewardType": "cash",
+      "startsAt": "2026-12-15",
+      "startLabel": "原创微博投稿开始",
+      "deadline": "2026-12-28",
+      "deadlineLabel": "原创微博投稿截止",
+      "format": "线上",
+      "reward": "达标作品参与瓜分万元级创作奖金池。按达标篇数分配，每人最高 500 元。",
+      "eligibility": "活动期间发布与赛事相关的原创微博，单篇热文指数须高于 200。",
+      "action": "带话题 #2026PEL刺激杯# 发布现场见闻、赛况分析或高光剪辑等原创内容。",
+      "url": "https://sina.cn/news/detail/5376343376400753.html",
+      "note": "PEL 和平精英职业联赛官方微博正文包含参与规则。比赛在 12 月 27 日结束，创作投稿持续至 12 月 28 日。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-16T06:00:47+08:00"
+  "updatedAt": "2026-12-16T11:59:00+08:00"
 }
