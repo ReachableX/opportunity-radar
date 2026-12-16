@@ -2281,7 +2281,48 @@
       "url": "https://sina.cn/news/detail/5376343376400753.html",
       "note": "PEL 和平精英职业联赛官方微博正文包含参与规则。比赛在 12 月 27 日结束，创作投稿持续至 12 月 28 日。",
       "evidence": "official"
+    },
+    {
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "format": "线上",
+      "evidence": "official",
+      "rewardType": "cash",
+      "startsAt": "2026-12-15",
+      "startLabel": "作品投稿开始",
+      "deadline": "2027-01-04",
+      "deadlineLabel": "作品投稿截止",
+      "id": "weibo-life-makeover-annual-2026",
+      "title": "《以闪亮之名》年度答卷 · 微博超话创作征集",
+      "platform": "微博",
+      "reward": "入选作品有机会获千元现金奖励，优秀作品另有官网展示机会。",
+      "eligibility": "围绕《以闪亮之名》最新版本创作，并符合对应子赛道要求。",
+      "action": "在游戏超话发作品，带上 #以闪亮之名年度答卷#、#微博游戏大赏# 和对应子赛道话题。",
+      "url": "https://www.sina.cn/news/detail/5376358429233039.html",
+      "note": "微博认证游戏官方账号发布，完整赛道及评奖细则见原帖长图。"
+    },
+    {
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "contest",
+      "format": "线上",
+      "evidence": "official",
+      "rewardType": "cash",
+      "startsAt": "2026-12-15",
+      "startLabel": "作品投稿开始",
+      "deadline": "2027-01-04",
+      "deadlineLabel": "作品投稿截止",
+      "id": "taptap-life-makeover-annual-2026",
+      "title": "《以闪亮之名》年度答卷 · TapTap 创作征集",
+      "platform": "TapTap",
+      "reward": "评选现金奖分为 1,000 元、500 元、200 元、100 元四档。",
+      "eligibility": "提交与游戏最新版本相关的原创作品，遵守所选赛道的作品要求及活动须知。",
+      "action": "在 TapTap《以闪亮之名》论坛发帖，带 #以闪亮之名创作者激励 和 #以闪亮之名年度答卷，并按规则图参与对应子赛道。",
+      "url": "https://www.taptap.cn/moment/881614921198993874",
+      "secondary": "https://img2-tc.tapimg.com/moment/etag/tc_1797246162433_902fd71c2bc670fe.jpg/_tap_ugc.jpg",
+      "note": "金额按 TapTap 专属规则图列示，图中另列作品审核、数据统计及领奖要求。"
     }
   ],
-  "updatedAt": "2026-12-16T11:59:00+08:00"
+  "updatedAt": "2026-12-16T17:59:41+08:00"
 }
