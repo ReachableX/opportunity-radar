@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-16",
+  "checkedOn": "2026-12-17",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -2322,7 +2322,28 @@
       "url": "https://www.taptap.cn/moment/881614921198993874",
       "secondary": "https://img2-tc.tapimg.com/moment/etag/tc_1797246162433_902fd71c2bc670fe.jpg/_tap_ugc.jpg",
       "note": "金额按 TapTap 专属规则图列示，图中另列作品审核、数据统计及领奖要求。"
+    },
+    {
+      "id": "genshin-miliastra-inspiration-73",
+      "title": "《原神》7.3 千星奇域 · 创作收益激励",
+      "platform": "米哈游",
+      "kind": "event",
+      "skill": "游戏开发",
+      "mode": "performance",
+      "rewardType": "variable",
+      "format": "线上",
+      "startsAt": "2026-12-16T11:00:00+08:00",
+      "startLabel": "奇域游玩激励期开始",
+      "deadline": "2027-01-26T23:59:00+08:00",
+      "deadlineLabel": "奇域游玩激励期结束",
+      "reward": "符合条件的创作者可获得一号创作票券，并在创作者中心兑换现金。官方公告未列每次游玩的收益金额。",
+      "eligibility": "奇匠等级达到 2 级，并已开启收益功能。",
+      "action": "在千星奇域发布可供玩家游玩的关卡。活动期间有关卡被玩家游玩，即有资格参与创作收益激励。",
+      "url": "https://www.hoyolab.com/article/47821413",
+      "secondary": "https://www.hoyolab.com/official/2/news",
+      "note": "时间和资格来自 HoYoLAB 英文官方公告。目录另有「结伴同游」主题投稿赛，两项活动的规则和截止时间各自独立。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-16T17:59:41+08:00"
+  "updatedAt": "2026-12-17T00:05:39+08:00"
 }
