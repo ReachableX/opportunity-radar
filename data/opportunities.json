@@ -2343,7 +2343,28 @@
       "secondary": "https://www.hoyolab.com/official/2/news",
       "note": "时间和资格来自 HoYoLAB 英文官方公告。目录另有「结伴同游」主题投稿赛，两项活动的规则和截止时间各自独立。",
       "evidence": "official"
+    },
+    {
+      "id": "weibo-sports-awards-review-2026",
+      "title": "微博体育大赏 · 年终盘点创作激励",
+      "platform": "微博",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "performance",
+      "rewardType": "cash",
+      "startsAt": "2026-12-16",
+      "startLabel": "年终盘点博文投稿开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "年终盘点博文投稿截止",
+      "format": "线上",
+      "reward": "按单篇热文指数分档计奖：超过 1,000 后，普通达标档每条 10 元，达到 5,000 为 30 元，达到 10,000 为 50 元。每条取最高适用档，每个账号累计最多 1,000 元。",
+      "eligibility": "内容须围绕体育年终盘点，单篇热文指数须高于 1,000。",
+      "action": "发博时带 #体育大赏# 及该活动下任一体育年终盘点话题，可写年度赛事回顾、运动员盘点、专业解读或个人运动记录。",
+      "url": "https://weibo.com/2/detail/5376825446634553",
+      "secondary": "https://m.weibo.cn/2/detail/5376581660836082",
+      "note": "以上为年终盘点博文的现金激励。活动另有原创视频赛道：带主话题，时长至少 1 分钟、清晰度至少 1080p，按播放价值时长排名，前 20 名瓜分千元年终奖。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-17T00:05:39+08:00"
+  "updatedAt": "2026-12-17T05:59:11+08:00"
 }
