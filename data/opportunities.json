@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-17",
+  "checkedOn": "2026-12-18",
   "entries": [
     {
       "id": "zhihu-s3",
@@ -2023,14 +2023,14 @@
       "rewardType": "cash",
       "startsAt": "2026-12-14",
       "startLabel": "开发开始",
-      "deadline": "2026-12-21T15:59:00+08:00",
+      "deadline": "2026-12-21T12:59:00+08:00",
       "deadlineLabel": "项目提交截止",
       "reward": "项目奖共 9 万美元，另设 1 万美元附加奖，总额最高 10 万美元。创业组与独立开发组各分两个模型类别，单个类别冠军分别为 1.6 万、1.1 万美元。",
       "eligibility": "可个人或最多 5 人组队；每位成员须年满 18 岁并达到当地成年年龄，单独注册且获批。所在地须可使用所选服务，领奖另受地区条件限制。",
-      "action": "赛期内用 Fireworks Nexus 开发新项目，通过 HackerSquad 提交项目说明、公开 GitHub 仓库和演示视频，并私下提交各成员脱敏的 Nexus 使用证明。",
+      "action": "赛期内用 Fireworks Nexus 开发新项目，通过活动后台提交项目说明、公开 GitHub 仓库和真人讲解的演示视频。每位成员须私下提交两张脱敏的 Nexus 使用证明截图并确认就绪，由一人提交项目。",
       "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
       "secondary": "https://ultra-fast-buildathon.fireworks.ai/prize",
-      "note": "开发开始仅公布日期。核实 Nexus 使用情况后才有获奖资格；支付与地区资格以主办方确认为准。"
+      "note": "主办方更新了交件时间。目录原收录北京时间 12 月 21 日 15:59，现按规则第 5 节提前至当天 12:59。开发开始仅公布日期；领奖须通过 Nexus 使用及地区资格核验。"
     },
     {
       "format": "线上",
@@ -2406,7 +2406,70 @@
       "secondary": "https://docs.qq.com/form/page/DWmR5cGdOdFJvQ2V5",
       "note": "按月滚动招募，单批报名截止未注明。现金加成另要求当月独立付费用户至少 50 人，流水达到运营与主播一对一确认的目标，奖励次月随工资结算。",
       "evidence": "official"
+    },
+    {
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "evidence": "official",
+      "startLabel": "项目提交开始",
+      "deadlineLabel": "项目提交截止",
+      "id": "devpost-developerweek-2027",
+      "title": "DeveloperWeek 2027 · 应用开发挑战赛",
+      "rewardType": "mixed",
+      "reward": "Devpost 列示现金奖项合计 11,000 美元，赞助挑战分别评奖。总冠军另获设备、会议通行证和宣传权益，主办方标称价值 12,500 美元。",
+      "startsAt": "2027-01-26T02:00:00+08:00",
+      "deadline": "2027-02-12T02:00:00+08:00",
+      "format": "可线上参赛，另设美国圣克拉拉现场活动",
+      "eligibility": "须满 18 岁并符合居住地成年及地区要求；可个人参赛或最多 5 人组队。活动页要求提前在 Eventbrite 和 Devpost 登记。",
+      "action": "开发 Web 或移动应用，在 Devpost 提交项目。可自选题目，也可按赞助商赛题参评现金奖。",
+      "url": "https://developerweek-2027-hackathon.devpost.com/",
+      "secondary": "https://developerweek-2027-hackathon.devpost.com/rules",
+      "note": "提交窗口按 Devpost 赛程表的太平洋标准时间换算。部分赞助奖项的具体赛题仍待 2027 年 1 月公布。"
+    },
+    {
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "evidence": "official",
+      "startLabel": "项目提交开始",
+      "deadlineLabel": "项目提交截止",
+      "id": "devpost-greater-philadelphia-decisions-2027",
+      "title": "大费城决策建模 · 社区原型开发赛",
+      "rewardType": "cash",
+      "reward": "活动页列有 BYOP 现金奖 100 美元，1 个获奖名额，具体评奖细则待公布。",
+      "startsAt": "2027-02-07T01:00:00+08:00",
+      "deadline": "2027-02-07T07:00:00+08:00",
+      "format": "美国费城 Pennovation Works 现场开发，Devpost 提交",
+      "eligibility": "向不同专业背景的已达各自居住地法定成年年龄的参赛者开放，受平台地区资格限制。项目须解决大费城地区的具体决策问题。",
+      "action": "在比赛当天制作能比较不同选择的原型，提交不超过 3 分钟的演示视频、代码仓库、运行说明，以及数据来源、假设和局限。",
+      "url": "https://tbd-hackathon.devpost.com/",
+      "secondary": "https://tbd-hackathon.devpost.com/rules",
+      "note": "当地赛期为 2 月 6 日；提交窗口按 Devpost 赛程表的美国东部标准时间换算。规则要求披露预先完成的部分。"
+    },
+    {
+      "platform": "Devpost",
+      "kind": "event",
+      "skill": "开发",
+      "mode": "contest",
+      "evidence": "official",
+      "startLabel": "项目提交开始",
+      "deadlineLabel": "项目提交截止",
+      "id": "devpost-rebelhacks-2027",
+      "title": "RebelHacks 2027 · 大学生软硬件开发赛",
+      "rewardType": "cash",
+      "reward": "主赛道设 1 个获奖名额，现金奖金 2,500 美元。",
+      "startsAt": "2027-02-21T03:00:00+08:00",
+      "deadline": "2027-02-22T03:00:00+08:00",
+      "format": "美国内华达大学拉斯维加斯分校现场，SEB 1311",
+      "eligibility": "限达到居住地法定成年年龄的高校学生，地区限制见活动页。",
+      "action": "在 24 小时内开发解决现实问题的软件或硬件项目，并在提交窗口内交付；活动页列出的评审标准为创意。",
+      "url": "https://rebelhacks-2027.devpost.com/",
+      "secondary": "https://rebelhacks-2027.devpost.com/details/dates",
+      "note": "提交窗口按太平洋标准时间换算。主办方规则页 https://rebelhacks-2027.devpost.com/rules 暂无正文，队伍人数及交付格式待公布。"
     }
   ],
-  "updatedAt": "2026-12-17T18:00:41+08:00"
+  "updatedAt": "2026-12-18T06:04:53+08:00"
 }
