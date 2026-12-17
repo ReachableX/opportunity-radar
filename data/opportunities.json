@@ -2385,7 +2385,28 @@
       "secondary": "https://img2-tc.tapimg.com/moment/etag/tc_1796109931743_ae1a05f62662eef2.png/_tap_ugc.jpg",
       "note": "单纯转发公告或罗列福利不参与结算。获奖名单在活动结束后 30 个工作日内于活动群公示。",
       "evidence": "official"
+    },
+    {
+      "id": "bilibili-outdoor-streamers-2026-12",
+      "title": "12 月优质户外主播招募计划",
+      "platform": "哔哩哔哩",
+      "kind": "event",
+      "skill": "直播",
+      "mode": "performance",
+      "rewardType": "cash",
+      "format": "户外实景直播",
+      "startsAt": "2026-12-01",
+      "startLabel": "12 月直播考核开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "12 月直播考核结束",
+      "reward": "入选后完成全部基础任务，获 2,000 元税前现金。符合营收要求可再获 1,000 元，每月合计最高 3,000 元，可与常规礼物分成叠加。",
+      "eligibility": "面向准备长期在 B 站开播的个人或公会主播，须有户外直播经验，能参与微信沟通、周计划和月度复盘。首批 10 人。",
+      "action": "通过官方表单提交 UID、直播间链接和计划。仅在生活或户外分区开播，12 月有效直播至少 20 天（每天至少 2 小时）、总计至少 80 小时、每周至少一场主题专场，户外实景时长占比至少 80%。",
+      "url": "https://www.bilibili.com/opus/1274537583845572613?live_from=71008",
+      "secondary": "https://docs.qq.com/form/page/DWmR5cGdOdFJvQ2V5",
+      "note": "按月滚动招募，单批报名截止未注明。现金加成另要求当月独立付费用户至少 50 人，流水达到运营与主播一对一确认的目标，奖励次月随工资结算。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-17T11:59:48+08:00"
+  "updatedAt": "2026-12-17T18:00:41+08:00"
 }
