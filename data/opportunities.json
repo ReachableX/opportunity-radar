@@ -2364,7 +2364,28 @@
       "secondary": "https://m.weibo.cn/2/detail/5376581660836082",
       "note": "以上为年终盘点博文的现金激励。活动另有原创视频赛道：带主话题，时长至少 1 分钟、清晰度至少 1080p，按播放价值时长排名，前 20 名瓜分千元年终奖。",
       "evidence": "official"
+    },
+    {
+      "id": "taptap-game-news-2026-12",
+      "title": "十二月游戏圈 · 游戏资讯与主机单机报道征集",
+      "platform": "TapTap",
+      "kind": "event",
+      "skill": "内容创作",
+      "mode": "performance",
+      "rewardType": "cash",
+      "format": "线上",
+      "startsAt": "2026-12-01",
+      "startLabel": "资讯稿件投稿开始",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "资讯稿件投稿截止",
+      "reward": "游戏圈赛道按达标篇数瓜分 3,000 元基础奖池，单篇基础奖励最高 10 元。通过优质评审且点赞与有效评论合计达到 10 次，可再获 10 元，每篇合计最高 20 元。主机单机赛道按达标篇数瓜分 2,000 元，不参加优质加成。",
+      "eligibility": "两条赛道的正文均须满 200 字。游戏圈基础奖要求单帖点赞与有效评论合计至少 5 次。作者自己的评论及楼中楼回复不计入。",
+      "action": "在 TapTap 游戏杂谈论坛发帖，按赛道带 #今天游戏圈发生了啥 或 #主机单机，注明信息来源。同一资讯只能选择一条赛道。",
+      "url": "https://www.taptap.cn/moment/876849288603240111",
+      "secondary": "https://img2-tc.tapimg.com/moment/etag/tc_1796109931743_ae1a05f62662eef2.png/_tap_ugc.jpg",
+      "note": "单纯转发公告或罗列福利不参与结算。获奖名单在活动结束后 30 个工作日内于活动群公示。",
+      "evidence": "official"
     }
   ],
-  "updatedAt": "2026-12-17T05:59:11+08:00"
+  "updatedAt": "2026-12-17T11:59:48+08:00"
 }
